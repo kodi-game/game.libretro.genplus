@@ -31,11 +31,11 @@ msgstr ""
 
 msgctxt "#30001"
 msgid "System Hardware"
-msgstr ""
+msgstr "系統硬體"
 
 msgctxt "#30002"
 msgid "System Region"
-msgstr ""
+msgstr "系統區域"
 
 msgctxt "#30003"
 msgid "System Boot ROM"
@@ -63,11 +63,11 @@ msgstr ""
 
 msgctxt "#30009"
 msgid "Core-Provided Aspect Ratio"
-msgstr ""
+msgstr "寬高比 (核心參數)"
 
 msgctxt "#30010"
 msgid "Borders"
-msgstr ""
+msgstr "邊框"
 
 msgctxt "#30011"
 msgid "Hide Master System Side Borders"
@@ -79,7 +79,7 @@ msgstr ""
 
 msgctxt "#30013"
 msgid "Blargg NTSC Filter"
-msgstr ""
+msgstr "NTSC濾波器"
 
 msgctxt "#30014"
 msgid "LCD Ghosting Filter"
@@ -91,11 +91,11 @@ msgstr ""
 
 msgctxt "#30016"
 msgid "Frameskip"
-msgstr ""
+msgstr "跳幀"
 
 msgctxt "#30017"
 msgid "Frameskip Threshold (%)"
-msgstr ""
+msgstr "跳幀上限 (%)"
 
 msgctxt "#30018"
 msgid "Master System FM (YM2413)"
@@ -103,7 +103,7 @@ msgstr ""
 
 msgctxt "#30019"
 msgid "Master System FM (YM2413) Core"
-msgstr ""
+msgstr "Master System FM (YM2413) 核心"
 
 msgctxt "#30020"
 msgid "Mega Drive/Genesis FM"
@@ -115,7 +115,7 @@ msgstr ""
 
 msgctxt "#30022"
 msgid "Audio Filter"
-msgstr ""
+msgstr "音訊濾波器"
 
 msgctxt "#30023"
 msgid "Low-Pass Filter %"
@@ -123,11 +123,11 @@ msgstr ""
 
 msgctxt "#30024"
 msgid "PSG Preamp Level"
-msgstr ""
+msgstr "PSG前級增益"
 
 msgctxt "#30025"
 msgid "FM Preamp Level"
-msgstr ""
+msgstr "FM前級增益"
 
 msgctxt "#30026"
 msgid "CD-DA Volume"
@@ -151,7 +151,7 @@ msgstr ""
 
 msgctxt "#30031"
 msgid "Light Gun Input"
-msgstr ""
+msgstr "光線槍輸入"
 
 msgctxt "#30032"
 msgid "Show Light Gun Crosshair"
@@ -163,7 +163,7 @@ msgstr ""
 
 msgctxt "#30034"
 msgid "Remove Per-Line Sprite Limit"
-msgstr ""
+msgstr "移除物件限制"
 
 msgctxt "#30035"
 msgid "Enhanced per-tile vertical scroll"
@@ -183,47 +183,47 @@ msgstr ""
 
 msgctxt "#30039"
 msgid "68K Address Error"
-msgstr ""
+msgstr "68K 位置錯誤"
 
 msgctxt "#30041"
 msgid "PSG Tone Channel 0 Volume %"
-msgstr ""
+msgstr "PSG聲道0 (方波) 音量 %"
 
 msgctxt "#30042"
 msgid "PSG Tone Channel 1 Volume %"
-msgstr ""
+msgstr "PSG聲道1 (方波) 音量 %"
 
 msgctxt "#30043"
 msgid "PSG Tone Channel 2 Volume %"
-msgstr ""
+msgstr "PSG聲道2 (方波) 音量 %"
 
 msgctxt "#30044"
 msgid "PSG Noise Channel 3 Volume %"
-msgstr ""
+msgstr "PSG聲道3 (雜訊) 音量 %"
 
 msgctxt "#30045"
 msgid "Mega Drive/Genesis FM Channel 0 Volume %"
-msgstr ""
+msgstr "Mega Drive/Genesis 調頻通道 0 音量 %"
 
 msgctxt "#30046"
 msgid "Mega Drive/Genesis FM Channel 1 Volume %"
-msgstr ""
+msgstr "Mega Drive/Genesis 調頻通道 1 音量 %"
 
 msgctxt "#30047"
 msgid "Mega Drive/Genesis FM Channel 2 Volume %"
-msgstr ""
+msgstr "Mega Drive/Genesis 調頻通道 2 音量 %"
 
 msgctxt "#30048"
 msgid "Mega Drive/Genesis FM Channel 3 Volume %"
-msgstr ""
+msgstr "Mega Drive/Genesis 調頻通道 3 音量 %"
 
 msgctxt "#30049"
 msgid "Mega Drive/Genesis FM Channel 4 Volume %"
-msgstr ""
+msgstr "Mega Drive/Genesis 調頻通道 4 音量 %"
 
 msgctxt "#30050"
 msgid "Mega Drive/Genesis FM Channel 5 Volume %"
-msgstr ""
+msgstr "Mega Drive/Genesis 調頻通道 5 音量 %"
 
 msgctxt "#30051"
 msgid "Master System FM (YM2413) Channel 0 Volume %"
@@ -275,7 +275,7 @@ msgstr ""
 
 msgctxt "#30063"
 msgid "System"
-msgstr ""
+msgstr "系統"
 
 msgctxt "#30064"
 msgid "Change base hardware selection, region, BIOS and Sega CD/Mega-CD save file settings."
@@ -287,7 +287,7 @@ msgstr ""
 
 msgctxt "#30066"
 msgid "Auto"
-msgstr ""
+msgstr "自動"
 
 msgctxt "#30067"
 msgid "SG-1000"
@@ -299,7 +299,7 @@ msgstr ""
 
 msgctxt "#30069"
 msgid "SG-1000 II + RAM Ext."
-msgstr ""
+msgstr "SG-1000 II (記憶體擴充卡)"
 
 msgctxt "#30070"
 msgid "Mark III"
@@ -319,7 +319,7 @@ msgstr ""
 
 msgctxt "#30074"
 msgid "Mega Drive/Genesis"
-msgstr ""
+msgstr "Mega Drive (Genesis)"
 
 msgctxt "#30075"
 msgid "Specify which region the system is from. For consoles other than the Game Gear, 'PAL' is 50 Hz, while 'NTSC' is 60 Hz. Games may run faster or slower than normal if the incorrect region is selected."
@@ -411,15 +411,15 @@ msgstr ""
 
 msgctxt "#30097"
 msgid "Sega/Mega CD"
-msgstr ""
+msgstr "光碟機 (Sega CD/Mega CD)"
 
 msgctxt "#30098"
 msgid "MegaSD"
-msgstr ""
+msgstr "燒錄卡 (MegaSD)"
 
 msgctxt "#30099"
 msgid "None"
-msgstr ""
+msgstr "無"
 
 msgctxt "#30100"
 msgid "Lock-On Technology is a Mega Drive/Genesis feature that allowed an older game to connect to the pass-through port of a special cartridge for extended or altered gameplay. This option specifies which type of special 'lock-on' cartridge to emulate. A corresponding bios file must be present in RetroArch's system directory."
@@ -427,43 +427,43 @@ msgstr ""
 
 msgctxt "#30101"
 msgid "Game Genie"
-msgstr ""
+msgstr "遊戲精靈金手指擴充卡"
 
 msgctxt "#30102"
 msgid "Action Replay (Pro)"
-msgstr ""
+msgstr "動作重播專業版金手指擴充卡"
 
 msgctxt "#30103"
 msgid "Sonic & Knuckles"
-msgstr ""
+msgstr "索尼克與奈克魯斯擴充卡 (Sonic & Knuckles)"
 
 msgctxt "#30104"
 msgid "Video"
-msgstr ""
+msgstr "顯示"
 
 msgctxt "#30105"
 msgid "Change aspect ratio, display cropping, video filter and frame skipping settings."
-msgstr ""
+msgstr "變更長寬比、畫面裁剪、影像濾鏡和跳幀的設定。"
 
 msgctxt "#30106"
 msgid "Choose the preferred content aspect ratio. This will only apply when RetroArch's aspect ratio is set to 'Core provided' in the Video settings."
-msgstr ""
+msgstr "設定畫面的寬高比, 僅限「設定/顯示/縮放」選項中, 設定「寬高比」為<核心參數>時使用。"
 
 msgctxt "#30107"
 msgid "Enable this to display the overscan regions at the top/bottom and/or left/right of the screen. These would normally be hidden by the bezel around the edge of a standard-definition television."
-msgstr ""
+msgstr "設定顯示螢幕四邊的過度掃描區域。"
 
 msgctxt "#30108"
 msgid "Top/Bottom"
-msgstr ""
+msgstr "上下邊"
 
 msgctxt "#30109"
 msgid "Left/Right"
-msgstr ""
+msgstr "左右邊"
 
 msgctxt "#30110"
 msgid "Full"
-msgstr ""
+msgstr "四邊"
 
 msgctxt "#30111"
 msgid "Cuts off 8 pixels from either the left side of the screen, or both left and right sides when running Master System games."
@@ -483,23 +483,23 @@ msgstr ""
 
 msgctxt "#30115"
 msgid "Apply a video filter to mimic various NTSC TV signals."
-msgstr ""
+msgstr "製作者Blargg編譯的NTSC濾波器, 用於模擬電視各種影像輸入信號的顯示效果。"
 
 msgctxt "#30116"
 msgid "Monochrome"
-msgstr ""
+msgstr "黑白"
 
 msgctxt "#30117"
 msgid "Composite"
-msgstr ""
+msgstr "AV端子 (複合端子)"
 
 msgctxt "#30118"
 msgid "S-Video"
-msgstr ""
+msgstr "S-端子 (獨立視訊端子)"
 
 msgctxt "#30119"
 msgid "RGB"
-msgstr ""
+msgstr "色差端子 (YPbPr)"
 
 msgctxt "#30120"
 msgid "Apply an image 'ghosting' filter to mimic the display characteristics of the Game Gear and Genesis Nomad LCD panels."
@@ -520,18 +520,22 @@ msgstr ""
 msgctxt "#30124"
 msgid "Skip frames to avoid audio buffer under-run (crackling). Improves performance at the expense of visual smoothness. 'Auto' skips frames when advised by the frontend. 'Manual' utilizes the 'Frameskip Threshold (%)' setting."
 msgstr ""
+"設定跳幀用以避免音訊緩衝區不足(產生破音), 用影像流暢度為代價提高效能。\n"
+"設定<自動>由前端系統控制跳幀, 設定<手動>由「跳幀上限(%)」控制跳幀。"
 
 msgctxt "#30125"
 msgid "Manual"
-msgstr ""
+msgstr "手動"
 
 msgctxt "#30126"
 msgid "When 'Frameskip' is set to 'Manual', specifies the audio buffer occupancy threshold (percentage) below which frames will be skipped. Higher values reduce the risk of crackling by causing frames to be dropped more frequently."
 msgstr ""
+"設定「跳幀」為<手動>時音頻緩衝區使用上限(%)。\n"
+"低於上限的影格將被跳過, 設定過高會導致頻繁丟失影格, 過低則是出現破音。"
 
 msgctxt "#30127"
 msgid "Audio"
-msgstr ""
+msgstr "音效"
 
 msgctxt "#30128"
 msgid "Change audio device settings."
@@ -583,11 +587,11 @@ msgstr ""
 
 msgctxt "#30140"
 msgid "Stereo"
-msgstr ""
+msgstr "立體聲"
 
 msgctxt "#30141"
 msgid "Mono"
-msgstr ""
+msgstr "單聲道"
 
 msgctxt "#30142"
 msgid "Enable a low pass audio filter to better simulate the characteristic sound of a Model 1 Mega Drive/Genesis."
@@ -631,7 +635,7 @@ msgstr ""
 
 msgctxt "#30152"
 msgid "Input"
-msgstr ""
+msgstr "輸入"
 
 msgctxt "#30153"
 msgid "Change light gun and/or mouse input settings."
@@ -643,11 +647,11 @@ msgstr ""
 
 msgctxt "#30155"
 msgid "Light Gun"
-msgstr ""
+msgstr "光線槍"
 
 msgctxt "#30156"
 msgid "Touchscreen"
-msgstr ""
+msgstr "觸控螢幕"
 
 msgctxt "#30157"
 msgid "Display light gun crosshairs when using the MD Menacer, MD Justifiers and MS Light Phaser input device types."
@@ -659,15 +663,17 @@ msgstr ""
 
 msgctxt "#30159"
 msgid "Emulation Hacks"
-msgstr ""
+msgstr "進階"
 
 msgctxt "#30160"
 msgid "Change processor overclocking and emulation accuracy settings that affect low-level performance and compatibility."
-msgstr ""
+msgstr "變更模擬器進階破解的設定。"
 
 msgctxt "#30161"
 msgid "Removes the original sprite-per-scanline hardware limit. This reduces flickering but can cause visual glitches, as some games exploit the hardware limit to generate special effects."
 msgstr ""
+"移除每條掃描線顯示物件數的硬體限制。\n"
+"減少畫面的閃爍但可能會導致圖形故障, 某些遊戲會利用硬體限制製作特殊效果。"
 
 msgctxt "#30162"
 msgid "Allows each individual cell to be scrolled vertically, instead of 16px 2-cell, by averaging out with the vscroll value of the neighbouring cell. This hack only applies to few games that use 2-cell vertical scroll mode."
@@ -767,7 +773,7 @@ msgstr ""
 
 msgctxt "#30186"
 msgid "Advanced Channel Volume Settings"
-msgstr ""
+msgstr "音效 (進階音量設定)"
 
 msgctxt "#30187"
 msgid "Change the volume of individual hardware audio channels."
@@ -775,27 +781,29 @@ msgstr ""
 
 msgctxt "#30188"
 msgid "Show Advanced Audio Volume Settings (Reopen menu)"
-msgstr ""
+msgstr "顯示音量進階設定 (需要重開選單)"
 
 msgctxt "#30189"
 msgid "Enable configuration of low-level audio channel parameters. NOTE: Quick Menu must be toggled for this setting to take effect."
 msgstr ""
+"開啟低階音訊通道參數的設定。\n"
+"注意: 此選項變更時需要重新進入核心選項才能生效。"
 
 msgctxt "#30190"
 msgid "Reduce the volume of the PSG Tone Channel 0."
-msgstr ""
+msgstr "設定PSG聲道0的音量。"
 
 msgctxt "#30191"
 msgid "Reduce the volume of the PSG Tone Channel 1."
-msgstr ""
+msgstr "設定PSG聲道1的音量。"
 
 msgctxt "#30192"
 msgid "Reduce the volume of the PSG Tone Channel 2."
-msgstr ""
+msgstr "設定PSG聲道2的音量。"
 
 msgctxt "#30193"
 msgid "Reduce the volume of the PSG Noise Channel 3."
-msgstr ""
+msgstr "設定PSG聲道3的音量。"
 
 msgctxt "#30194"
 msgid "Reduce the volume of the Mega Drive/Genesis FM Channel 0. Only works with MAME FM emulators."

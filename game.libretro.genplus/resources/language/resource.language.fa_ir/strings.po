@@ -63,7 +63,7 @@ msgstr ""
 
 msgctxt "#30009"
 msgid "Core-Provided Aspect Ratio"
-msgstr ""
+msgstr "نسبت تصویر فراهم‌شده توسط هسته"
 
 msgctxt "#30010"
 msgid "Borders"
@@ -91,11 +91,11 @@ msgstr ""
 
 msgctxt "#30016"
 msgid "Frameskip"
-msgstr ""
+msgstr "پرش فریم"
 
 msgctxt "#30017"
 msgid "Frameskip Threshold (%)"
-msgstr ""
+msgstr "آستانهٔ پرش فریم (٪)"
 
 msgctxt "#30018"
 msgid "Master System FM (YM2413)"
@@ -115,7 +115,7 @@ msgstr ""
 
 msgctxt "#30022"
 msgid "Audio Filter"
-msgstr ""
+msgstr "پالایهٔ صدا"
 
 msgctxt "#30023"
 msgid "Low-Pass Filter %"
@@ -275,7 +275,7 @@ msgstr ""
 
 msgctxt "#30063"
 msgid "System"
-msgstr ""
+msgstr "سیستم"
 
 msgctxt "#30064"
 msgid "Change base hardware selection, region, BIOS and Sega CD/Mega-CD save file settings."
@@ -287,7 +287,7 @@ msgstr ""
 
 msgctxt "#30066"
 msgid "Auto"
-msgstr ""
+msgstr "خودکار"
 
 msgctxt "#30067"
 msgid "SG-1000"
@@ -419,7 +419,7 @@ msgstr ""
 
 msgctxt "#30099"
 msgid "None"
-msgstr ""
+msgstr "هیچکدام"
 
 msgctxt "#30100"
 msgid "Lock-On Technology is a Mega Drive/Genesis feature that allowed an older game to connect to the pass-through port of a special cartridge for extended or altered gameplay. This option specifies which type of special 'lock-on' cartridge to emulate. A corresponding bios file must be present in RetroArch's system directory."
@@ -439,7 +439,7 @@ msgstr ""
 
 msgctxt "#30104"
 msgid "Video"
-msgstr ""
+msgstr "ویدیو"
 
 msgctxt "#30105"
 msgid "Change aspect ratio, display cropping, video filter and frame skipping settings."
@@ -519,19 +519,19 @@ msgstr ""
 
 msgctxt "#30124"
 msgid "Skip frames to avoid audio buffer under-run (crackling). Improves performance at the expense of visual smoothness. 'Auto' skips frames when advised by the frontend. 'Manual' utilizes the 'Frameskip Threshold (%)' setting."
-msgstr ""
+msgstr "برای جلوگیری از اجرا شدن بافر صوتی (ترق زدن) از فریم‌ها پرش کنید. عملکرد را در ازای صاف‌بودن تصویر بهبود می‌بخشد. حالت «خودکار»هنگام توصیهٔ پیشانه از روی فریم‌ها می‌پرد. حالت «دستی» تنظیم «آستانهٔ پرش فریم (٪)» را فعال می‌کند."
 
 msgctxt "#30125"
 msgid "Manual"
-msgstr ""
+msgstr "دستی"
 
 msgctxt "#30126"
 msgid "When 'Frameskip' is set to 'Manual', specifies the audio buffer occupancy threshold (percentage) below which frames will be skipped. Higher values reduce the risk of crackling by causing frames to be dropped more frequently."
-msgstr ""
+msgstr "زمانی که «پرش فریم» روی «دستی» تنظیم شده باشد، آستانهٔ (درصد) اشغال بافر صوتی را برای پرش از روی فریم‌ها تنظیم می‌کند. مقادیر بالاتر احتمال ترق خوردن صدا را با رها کردن فریم‌های بیشتر، کاهش می‌دهد."
 
 msgctxt "#30127"
 msgid "Audio"
-msgstr ""
+msgstr "صدا"
 
 msgctxt "#30128"
 msgid "Change audio device settings."
@@ -631,7 +631,7 @@ msgstr ""
 
 msgctxt "#30152"
 msgid "Input"
-msgstr ""
+msgstr "ورودی"
 
 msgctxt "#30153"
 msgid "Change light gun and/or mouse input settings."

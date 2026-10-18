@@ -31,7 +31,7 @@ msgstr ""
 
 msgctxt "#30001"
 msgid "System Hardware"
-msgstr ""
+msgstr "Peranti Keras Sistem"
 
 msgctxt "#30002"
 msgid "System Region"
@@ -43,19 +43,19 @@ msgstr ""
 
 msgctxt "#30004"
 msgid "CD System BRAM (Requires Restart)"
-msgstr ""
+msgstr "BRAM Sistem CD (Perlu Mulai Ulang)"
 
 msgctxt "#30005"
 msgid "CD Backup Cart BRAM (Requires Restart)"
-msgstr ""
+msgstr "BRAM Memori CD (Perlu Mulai Ulang)"
 
 msgctxt "#30006"
 msgid "CD Backup Cart BRAM Size (Requires Restart)"
-msgstr ""
+msgstr "Ukuran BRAM Memori CD (Perlu Mulai Ulang)"
 
 msgctxt "#30007"
 msgid "CD add-on (MD mode) (Requires Restart)"
-msgstr ""
+msgstr "Pengaya CD di mode MD (Perlu Mulai Ulang)"
 
 msgctxt "#30008"
 msgid "Cartridge Lock-On"
@@ -87,7 +87,7 @@ msgstr ""
 
 msgctxt "#30015"
 msgid "Interlaced Mode 2 Output"
-msgstr ""
+msgstr "Keluaran Selang-Seling Mode 2"
 
 msgctxt "#30016"
 msgid "Frameskip"
@@ -115,7 +115,7 @@ msgstr ""
 
 msgctxt "#30022"
 msgid "Audio Filter"
-msgstr ""
+msgstr "Saring Audio"
 
 msgctxt "#30023"
 msgid "Low-Pass Filter %"
@@ -167,11 +167,11 @@ msgstr ""
 
 msgctxt "#30035"
 msgid "Enhanced per-tile vertical scroll"
-msgstr ""
+msgstr "Gulir menegak berpeningkat"
 
 msgctxt "#30036"
 msgid "Enhanced per-tile vertical scroll limit"
-msgstr ""
+msgstr "Batas gulir menegak berpeningkat"
 
 msgctxt "#30037"
 msgid "CPU Speed"
@@ -267,19 +267,19 @@ msgstr ""
 
 msgctxt "#30061"
 msgid "CD Access Time"
-msgstr ""
+msgstr "Waktu Akses CD"
 
 msgctxt "#30062"
 msgid "CD Image Cache"
-msgstr ""
+msgstr "Tembolok Citra CD"
 
 msgctxt "#30063"
 msgid "System"
-msgstr ""
+msgstr "Sistem"
 
 msgctxt "#30064"
 msgid "Change base hardware selection, region, BIOS and Sega CD/Mega-CD save file settings."
-msgstr ""
+msgstr "Mengubah peranti keras dasar, daerah, BIOS, dan pengaturan simpanan Sega CD/Mega-CD."
 
 msgctxt "#30065"
 msgid "Runs loaded content with a specific emulated console. 'Auto' will select the most appropriate system for the current game."
@@ -287,7 +287,7 @@ msgstr ""
 
 msgctxt "#30066"
 msgid "Auto"
-msgstr ""
+msgstr "Otomatis"
 
 msgctxt "#30067"
 msgid "SG-1000"
@@ -419,7 +419,7 @@ msgstr ""
 
 msgctxt "#30099"
 msgid "None"
-msgstr ""
+msgstr "Tak ada"
 
 msgctxt "#30100"
 msgid "Lock-On Technology is a Mega Drive/Genesis feature that allowed an older game to connect to the pass-through port of a special cartridge for extended or altered gameplay. This option specifies which type of special 'lock-on' cartridge to emulate. A corresponding bios file must be present in RetroArch's system directory."
@@ -443,7 +443,7 @@ msgstr ""
 
 msgctxt "#30105"
 msgid "Change aspect ratio, display cropping, video filter and frame skipping settings."
-msgstr ""
+msgstr "Mengubah pengaturan rasio aspek, pangkas layar, saring video, dan pelewatan bingkai."
 
 msgctxt "#30106"
 msgid "Choose the preferred content aspect ratio. This will only apply when RetroArch's aspect ratio is set to 'Core provided' in the Video settings."
@@ -507,7 +507,7 @@ msgstr ""
 
 msgctxt "#30121"
 msgid "Interlaced Mode 2 allows the Mega Drive/Genesis to output a double height (high resolution) 320x448 image by drawing alternate scan lines each frame (this is used by Sonic the Hedgehog 2 and Combat Cars multiplayer modes). 'Double Field' mimics original hardware, producing a sharp image with flickering/interlacing artifacts. 'Single Field' applies a deinterlacing filter, which stabilizes the image but causes mild blurring."
-msgstr ""
+msgstr "Mode 2 Selang-Seling mengizinkan Mega Drive/Genesis berkeluaran gambar 320x448 dwiganda (resolusi tinggi) dengan menggambar garis pindai di tiap bingkai (seperti di mode main rangkap Sonic the Hedgehog 2 dan Combat Cars). 'Medan Ganda' meniru peranti keras asli, bergambar tajam dengan artifak selang-seling/kelap-kelip. 'Medan Tunggal' menerapkan saring deinterlasi untuk menstabilkan gambar tapi sedikit buram."
 
 msgctxt "#30122"
 msgid "Single Field"
@@ -527,11 +527,11 @@ msgstr ""
 
 msgctxt "#30126"
 msgid "When 'Frameskip' is set to 'Manual', specifies the audio buffer occupancy threshold (percentage) below which frames will be skipped. Higher values reduce the risk of crackling by causing frames to be dropped more frequently."
-msgstr ""
+msgstr "Saat 'Lewati Bingkai' diatur ke 'Manual', tentukan (persentase) ambang batas hunian dapar audio di bawah untuk melewati berapa bingkai. Nilai lebih tinggi akan mengurangi bunyi derak dengan cara membuat laju bingkai sering anjlok."
 
 msgctxt "#30127"
 msgid "Audio"
-msgstr ""
+msgstr "Suara"
 
 msgctxt "#30128"
 msgid "Change audio device settings."
@@ -567,7 +567,7 @@ msgstr ""
 
 msgctxt "#30136"
 msgid "MAME (Enhanced YM3438)"
-msgstr ""
+msgstr "MAME (Berpeningkat YM3438)"
 
 msgctxt "#30137"
 msgid "Nuked (YM2612)"
@@ -631,7 +631,7 @@ msgstr ""
 
 msgctxt "#30152"
 msgid "Input"
-msgstr ""
+msgstr "Masukan"
 
 msgctxt "#30153"
 msgid "Change light gun and/or mouse input settings."
@@ -647,7 +647,7 @@ msgstr ""
 
 msgctxt "#30156"
 msgid "Touchscreen"
-msgstr ""
+msgstr "Layar Sentuh"
 
 msgctxt "#30157"
 msgid "Display light gun crosshairs when using the MD Menacer, MD Justifiers and MS Light Phaser input device types."
@@ -659,7 +659,7 @@ msgstr ""
 
 msgctxt "#30159"
 msgid "Emulation Hacks"
-msgstr ""
+msgstr "Peretasan Emulasi"
 
 msgctxt "#30160"
 msgid "Change processor overclocking and emulation accuracy settings that affect low-level performance and compatibility."
@@ -667,7 +667,7 @@ msgstr ""
 
 msgctxt "#30161"
 msgid "Removes the original sprite-per-scanline hardware limit. This reduces flickering but can cause visual glitches, as some games exploit the hardware limit to generate special effects."
-msgstr ""
+msgstr "Melepas batas asli sprite tiap garis pindai peranti keras. Ini mengurangi kelap-kelip tapi visual akan kacau, beberapa permainan memanfaatkan batas peranti keras untuk efek khusus."
 
 msgctxt "#30162"
 msgid "Allows each individual cell to be scrolled vertically, instead of 16px 2-cell, by averaging out with the vscroll value of the neighbouring cell. This hack only applies to few games that use 2-cell vertical scroll mode."
@@ -763,7 +763,7 @@ msgstr ""
 
 msgctxt "#30185"
 msgid "Load CD image to memory on startup. CHD supported only. Restart Required."
-msgstr ""
+msgstr "Memuat citra CD ke memori saat awal buka. Hanya mendukung CHD. Perlu Mulai Ulang."
 
 msgctxt "#30186"
 msgid "Advanced Channel Volume Settings"
@@ -771,7 +771,7 @@ msgstr ""
 
 msgctxt "#30187"
 msgid "Change the volume of individual hardware audio channels."
-msgstr ""
+msgstr "Mengubah terpisah volume saluran audio peranti keras."
 
 msgctxt "#30188"
 msgid "Show Advanced Audio Volume Settings (Reopen menu)"
@@ -882,5 +882,5 @@ msgstr ""
 #~ msgstr "Pengaturan"
 
 #~ msgctxt "#30014"
-#~ msgid "Frameskip"
+#~ msgid "LCD Ghosting Filter"
 #~ msgstr "Frame skip"

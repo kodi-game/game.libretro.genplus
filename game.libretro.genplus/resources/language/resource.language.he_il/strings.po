@@ -439,7 +439,7 @@ msgstr ""
 
 msgctxt "#30104"
 msgid "Video"
-msgstr ""
+msgstr "וידאו"
 
 msgctxt "#30105"
 msgid "Change aspect ratio, display cropping, video filter and frame skipping settings."
@@ -531,7 +531,7 @@ msgstr ""
 
 msgctxt "#30127"
 msgid "Audio"
-msgstr ""
+msgstr "שמע"
 
 msgctxt "#30128"
 msgid "Change audio device settings."
@@ -631,7 +631,7 @@ msgstr ""
 
 msgctxt "#30152"
 msgid "Input"
-msgstr ""
+msgstr "קלט"
 
 msgctxt "#30153"
 msgid "Change light gun and/or mouse input settings."

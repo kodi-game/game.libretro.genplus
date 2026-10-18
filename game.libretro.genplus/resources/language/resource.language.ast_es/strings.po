@@ -31,7 +31,7 @@ msgstr ""
 
 msgctxt "#30001"
 msgid "System Hardware"
-msgstr ""
+msgstr "Hardware del sistema"
 
 msgctxt "#30002"
 msgid "System Region"
@@ -39,7 +39,7 @@ msgstr "Rexón del sistema"
 
 msgctxt "#30003"
 msgid "System Boot ROM"
-msgstr ""
+msgstr "ROM d'arrinque del sistema"
 
 msgctxt "#30004"
 msgid "CD System BRAM (Requires Restart)"
@@ -59,15 +59,15 @@ msgstr ""
 
 msgctxt "#30008"
 msgid "Cartridge Lock-On"
-msgstr ""
+msgstr "Lock-On de cartuchos"
 
 msgctxt "#30009"
 msgid "Core-Provided Aspect Ratio"
-msgstr ""
+msgstr "Proporción d'aspeutu fornida pol nucleu"
 
 msgctxt "#30010"
 msgid "Borders"
-msgstr ""
+msgstr "Berbesos"
 
 msgctxt "#30011"
 msgid "Hide Master System Side Borders"
@@ -91,7 +91,7 @@ msgstr ""
 
 msgctxt "#30016"
 msgid "Frameskip"
-msgstr ""
+msgstr "Saltu de fotogrames"
 
 msgctxt "#30017"
 msgid "Frameskip Threshold (%)"
@@ -107,11 +107,11 @@ msgstr ""
 
 msgctxt "#30020"
 msgid "Mega Drive/Genesis FM"
-msgstr ""
+msgstr "FM de Mega Drive/Genesis"
 
 msgctxt "#30021"
 msgid "Sound Output"
-msgstr ""
+msgstr "Salida del soníu"
 
 msgctxt "#30022"
 msgid "Audio Filter"
@@ -179,7 +179,7 @@ msgstr ""
 
 msgctxt "#30038"
 msgid "System Lock-Ups"
-msgstr ""
+msgstr "Bloqueos del sistema"
 
 msgctxt "#30039"
 msgid "68K Address Error"
@@ -275,7 +275,7 @@ msgstr ""
 
 msgctxt "#30063"
 msgid "System"
-msgstr ""
+msgstr "Sistema"
 
 msgctxt "#30064"
 msgid "Change base hardware selection, region, BIOS and Sega CD/Mega-CD save file settings."
@@ -347,11 +347,11 @@ msgstr ""
 
 msgctxt "#30081"
 msgid "NTSC (60Hz)"
-msgstr ""
+msgstr "NTSC (60 Hz)"
 
 msgctxt "#30082"
 msgid "PAL (50Hz)"
-msgstr ""
+msgstr "PAL (50 Hz)"
 
 msgctxt "#30083"
 msgid "Use official BIOS/bootloader for emulated hardware, if present in RetroArch's system directory. Displays console-specific start-up sequence/animation, then runs loaded content."
@@ -423,7 +423,7 @@ msgstr ""
 
 msgctxt "#30100"
 msgid "Lock-On Technology is a Mega Drive/Genesis feature that allowed an older game to connect to the pass-through port of a special cartridge for extended or altered gameplay. This option specifies which type of special 'lock-on' cartridge to emulate. A corresponding bios file must be present in RetroArch's system directory."
-msgstr ""
+msgstr "La teunoloxía Lock-On ye una función de Mega Drive que permitía a los xuegos conectase al puertu d'interconexón d'un cartuchu especial p'aumenta o alteriar el so conteníu. Esta opción especifica qué tipu de cartuchu Lock-On especial hai qu'emular. Los ficheros de BIOS correspondientes han tar nel direutoriu «system» de RetroArch."
 
 msgctxt "#30101"
 msgid "Game Genie"
@@ -439,7 +439,7 @@ msgstr ""
 
 msgctxt "#30104"
 msgid "Video"
-msgstr ""
+msgstr "Videu"
 
 msgctxt "#30105"
 msgid "Change aspect ratio, display cropping, video filter and frame skipping settings."
@@ -511,11 +511,11 @@ msgstr ""
 
 msgctxt "#30122"
 msgid "Single Field"
-msgstr ""
+msgstr "Campu únicu"
 
 msgctxt "#30123"
 msgid "Double Field"
-msgstr ""
+msgstr "Campu doble"
 
 msgctxt "#30124"
 msgid "Skip frames to avoid audio buffer under-run (crackling). Improves performance at the expense of visual smoothness. 'Auto' skips frames when advised by the frontend. 'Manual' utilizes the 'Frameskip Threshold (%)' setting."
@@ -531,7 +531,7 @@ msgstr ""
 
 msgctxt "#30127"
 msgid "Audio"
-msgstr ""
+msgstr "Audiu"
 
 msgctxt "#30128"
 msgid "Change audio device settings."
@@ -583,11 +583,11 @@ msgstr ""
 
 msgctxt "#30140"
 msgid "Stereo"
-msgstr ""
+msgstr "Estéreu"
 
 msgctxt "#30141"
 msgid "Mono"
-msgstr ""
+msgstr "Monu"
 
 msgctxt "#30142"
 msgid "Enable a low pass audio filter to better simulate the characteristic sound of a Model 1 Mega Drive/Genesis."
@@ -631,7 +631,7 @@ msgstr ""
 
 msgctxt "#30152"
 msgid "Input"
-msgstr ""
+msgstr "Controles"
 
 msgctxt "#30153"
 msgid "Change light gun and/or mouse input settings."
@@ -647,7 +647,7 @@ msgstr ""
 
 msgctxt "#30156"
 msgid "Touchscreen"
-msgstr ""
+msgstr "Pantalla táctil"
 
 msgctxt "#30157"
 msgid "Display light gun crosshairs when using the MD Menacer, MD Justifiers and MS Light Phaser input device types."
@@ -659,7 +659,7 @@ msgstr ""
 
 msgctxt "#30159"
 msgid "Emulation Hacks"
-msgstr ""
+msgstr "Hacks de la emulación"
 
 msgctxt "#30160"
 msgid "Change processor overclocking and emulation accuracy settings that affect low-level performance and compatibility."
@@ -751,7 +751,7 @@ msgstr ""
 
 msgctxt "#30182"
 msgid "Emulate system lock-ups that occur on real hardware when performing illegal address access. This should only be disabled when playing certain demos and homebrew that rely on illegal behavior for correct operation."
-msgstr ""
+msgstr "Emula los bloqueos del sistema que se producen nel hardware real cuando s'accede a direiciones illegales. Esta opción namás habría desactivase cuando se xueguen ciertes demos ya programes homebrew que s'enconten nel comportamientu illegal pa funcionar correutamente."
 
 msgctxt "#30183"
 msgid "The Mega Drive/Genesis main CPU (Motorola 68000) generates an Address Error exception (crash) when attempting to perform unaligned memory access. Enabling this will simulate this behavior. It should only be disabled when playing ROM hacks, since these are typically developed using less accurate emulators and may rely on invalid RAM access for correct operation."
@@ -767,7 +767,7 @@ msgstr ""
 
 msgctxt "#30186"
 msgid "Advanced Channel Volume Settings"
-msgstr ""
+msgstr "Configuración avanzada del volume de les canales"
 
 msgctxt "#30187"
 msgid "Change the volume of individual hardware audio channels."

@@ -31,31 +31,31 @@ msgstr ""
 
 msgctxt "#30001"
 msgid "System Hardware"
-msgstr ""
+msgstr "Phần cứng"
 
 msgctxt "#30002"
 msgid "System Region"
-msgstr ""
+msgstr "Vùng Hệ thống"
 
 msgctxt "#30003"
 msgid "System Boot ROM"
-msgstr ""
+msgstr "ROM khởi động hệ thống"
 
 msgctxt "#30004"
 msgid "CD System BRAM (Requires Restart)"
-msgstr ""
+msgstr "BRAM Hệ thống CD (Cần khởi động lại)"
 
 msgctxt "#30005"
 msgid "CD Backup Cart BRAM (Requires Restart)"
-msgstr ""
+msgstr "BRAM Cart Dự phòng CD (Cần khởi động lại)"
 
 msgctxt "#30006"
 msgid "CD Backup Cart BRAM Size (Requires Restart)"
-msgstr ""
+msgstr "Kích thước BRAM Cart Dự phòng CD (Cần khởi động lại)"
 
 msgctxt "#30007"
 msgid "CD add-on (MD mode) (Requires Restart)"
-msgstr ""
+msgstr "Phụ kiện CD (chế độ MD) (Cần khởi động lại)"
 
 msgctxt "#30008"
 msgid "Cartridge Lock-On"
@@ -63,39 +63,39 @@ msgstr ""
 
 msgctxt "#30009"
 msgid "Core-Provided Aspect Ratio"
-msgstr ""
+msgstr "Tỷ lệ khung hình do lõi cung cấp"
 
 msgctxt "#30010"
 msgid "Borders"
-msgstr ""
+msgstr "Viền"
 
 msgctxt "#30011"
 msgid "Hide Master System Side Borders"
-msgstr ""
+msgstr "Ẩn viền bên Master System"
 
 msgctxt "#30012"
 msgid "Game Gear Extended Screen"
-msgstr ""
+msgstr "Mở rộng màn hình Game Gear"
 
 msgctxt "#30013"
 msgid "Blargg NTSC Filter"
-msgstr ""
+msgstr "Bộ lọc NTSC Blargg"
 
 msgctxt "#30014"
 msgid "LCD Ghosting Filter"
-msgstr ""
+msgstr "Bộ lọc bóng ma LCD"
 
 msgctxt "#30015"
 msgid "Interlaced Mode 2 Output"
-msgstr ""
+msgstr "Chế độ xen kẽ 2"
 
 msgctxt "#30016"
 msgid "Frameskip"
-msgstr ""
+msgstr "Bỏ qua khung hình"
 
 msgctxt "#30017"
 msgid "Frameskip Threshold (%)"
-msgstr ""
+msgstr "Ngưỡng bỏ qua khung hình (%)"
 
 msgctxt "#30018"
 msgid "Master System FM (YM2413)"
@@ -103,7 +103,7 @@ msgstr ""
 
 msgctxt "#30019"
 msgid "Master System FM (YM2413) Core"
-msgstr ""
+msgstr "Master System FM (YM2413) trình giả lập"
 
 msgctxt "#30020"
 msgid "Mega Drive/Genesis FM"
@@ -111,23 +111,23 @@ msgstr ""
 
 msgctxt "#30021"
 msgid "Sound Output"
-msgstr ""
+msgstr "Đầu ra âm thanh"
 
 msgctxt "#30022"
 msgid "Audio Filter"
-msgstr ""
+msgstr "Bộ lọc âm thanh"
 
 msgctxt "#30023"
 msgid "Low-Pass Filter %"
-msgstr ""
+msgstr "Tỷ lệ bộ lọc Low-Pass %"
 
 msgctxt "#30024"
 msgid "PSG Preamp Level"
-msgstr ""
+msgstr "Mức tiền khuếch đại PSG"
 
 msgctxt "#30025"
 msgid "FM Preamp Level"
-msgstr ""
+msgstr "Mức tiền khuếch đại FM"
 
 msgctxt "#30026"
 msgid "CD-DA Volume"
@@ -159,19 +159,19 @@ msgstr ""
 
 msgctxt "#30033"
 msgid "Invert Mouse Y-Axis"
-msgstr ""
+msgstr "Đảo trục Y của chuột"
 
 msgctxt "#30034"
 msgid "Remove Per-Line Sprite Limit"
-msgstr ""
+msgstr "Bỏ giới hạn sprite trên mỗi dòng"
 
 msgctxt "#30035"
 msgid "Enhanced per-tile vertical scroll"
-msgstr ""
+msgstr "Cuộn dọc nâng cao theo từng ô"
 
 msgctxt "#30036"
 msgid "Enhanced per-tile vertical scroll limit"
-msgstr ""
+msgstr "Giới hạn cuộn dọc nâng cao theo từng ô"
 
 msgctxt "#30037"
 msgid "CPU Speed"
@@ -179,115 +179,115 @@ msgstr ""
 
 msgctxt "#30038"
 msgid "System Lock-Ups"
-msgstr ""
+msgstr "Khóa hệ thống"
 
 msgctxt "#30039"
 msgid "68K Address Error"
-msgstr ""
+msgstr "Lỗi địa chỉ 68K"
 
 msgctxt "#30041"
 msgid "PSG Tone Channel 0 Volume %"
-msgstr ""
+msgstr "Âm lượng kênh Tone PSG 0 %"
 
 msgctxt "#30042"
 msgid "PSG Tone Channel 1 Volume %"
-msgstr ""
+msgstr "Âm lượng kênh Tone PSG 1 %"
 
 msgctxt "#30043"
 msgid "PSG Tone Channel 2 Volume %"
-msgstr ""
+msgstr "Âm lượng Kênh Âm PSG 2 %"
 
 msgctxt "#30044"
 msgid "PSG Noise Channel 3 Volume %"
-msgstr ""
+msgstr "Âm lượng Kênh Tiếng Ồn PSG 3 %"
 
 msgctxt "#30045"
 msgid "Mega Drive/Genesis FM Channel 0 Volume %"
-msgstr ""
+msgstr "Âm lượng Kênh FM Mega Drive/Genesis 0 %"
 
 msgctxt "#30046"
 msgid "Mega Drive/Genesis FM Channel 1 Volume %"
-msgstr ""
+msgstr "Âm lượng Kênh FM Mega Drive/Genesis 1 %"
 
 msgctxt "#30047"
 msgid "Mega Drive/Genesis FM Channel 2 Volume %"
-msgstr ""
+msgstr "Âm lượng Kênh FM Mega Drive/Genesis 2 %"
 
 msgctxt "#30048"
 msgid "Mega Drive/Genesis FM Channel 3 Volume %"
-msgstr ""
+msgstr "Âm lượng Kênh FM Mega Drive/Genesis 3 %"
 
 msgctxt "#30049"
 msgid "Mega Drive/Genesis FM Channel 4 Volume %"
-msgstr ""
+msgstr "Âm lượng Kênh FM Mega Drive/Genesis 4 %"
 
 msgctxt "#30050"
 msgid "Mega Drive/Genesis FM Channel 5 Volume %"
-msgstr ""
+msgstr "Âm lượng Kênh FM Mega Drive/Genesis 5"
 
 msgctxt "#30051"
 msgid "Master System FM (YM2413) Channel 0 Volume %"
-msgstr ""
+msgstr "Âm lượng kênh 0 FM Master System (YM2413) %"
 
 msgctxt "#30052"
 msgid "Master System FM (YM2413) Channel 1 Volume %"
-msgstr ""
+msgstr "Âm lượng kênh 1 FM Master System (YM2413) %"
 
 msgctxt "#30053"
 msgid "Master System FM (YM2413) Channel 2 Volume %"
-msgstr ""
+msgstr "Âm lượng kênh 2 FM Master System (YM2413) %"
 
 msgctxt "#30054"
 msgid "Master System FM (YM2413) Channel 3 Volume %"
-msgstr ""
+msgstr "Âm lượng kênh 3 FM Master System (YM2413) %"
 
 msgctxt "#30055"
 msgid "Master System FM (YM2413) Channel 4 Volume %"
-msgstr ""
+msgstr "Âm lượng kênh 4 FM Master System (YM2413) %"
 
 msgctxt "#30056"
 msgid "Master System FM (YM2413) Channel 5 Volume %"
-msgstr ""
+msgstr "Âm lượng kênh 5 FM Master System (YM2413) %"
 
 msgctxt "#30057"
 msgid "Master System FM (YM2413) Channel 6 Volume %"
-msgstr ""
+msgstr "Âm lượng kênh 6 FM Master System (YM2413) %"
 
 msgctxt "#30058"
 msgid "Master System FM (YM2413) Channel 7 Volume %"
-msgstr ""
+msgstr "Âm lượng Kênh 7 Master System FM (YM2413) %"
 
 msgctxt "#30059"
 msgid "Master System FM (YM2413) Channel 8 Volume %"
-msgstr ""
+msgstr "Âm lượng Kênh 8 Master System FM (YM2413) %"
 
 msgctxt "#30060"
 msgid "Force VDP Mode"
-msgstr ""
+msgstr "Chế độ VDP bắt buộc"
 
 msgctxt "#30061"
 msgid "CD Access Time"
-msgstr ""
+msgstr "Thời gian truy cập CD"
 
 msgctxt "#30062"
 msgid "CD Image Cache"
-msgstr ""
+msgstr "Bộ nhớ đệm hình ảnh CD"
 
 msgctxt "#30063"
 msgid "System"
-msgstr ""
+msgstr "Hệ thống"
 
 msgctxt "#30064"
 msgid "Change base hardware selection, region, BIOS and Sega CD/Mega-CD save file settings."
-msgstr ""
+msgstr "Thay đổi lựa chọn phần cứng cơ bản, vùng, BIOS và cài đặt tệp lưu Sega CD/Mega-CD."
 
 msgctxt "#30065"
 msgid "Runs loaded content with a specific emulated console. 'Auto' will select the most appropriate system for the current game."
-msgstr ""
+msgstr "Chạy nội dung được chọn với giả lập cụ thể. 'Tự động' sẽ chọn giả lập phù hợp nhất cho trò chơi hiện tại."
 
 msgctxt "#30066"
 msgid "Auto"
-msgstr ""
+msgstr "Tự động"
 
 msgctxt "#30067"
 msgid "SG-1000"
@@ -299,7 +299,7 @@ msgstr ""
 
 msgctxt "#30069"
 msgid "SG-1000 II + RAM Ext."
-msgstr ""
+msgstr "SG-1000 II + RAM mở rộng."
 
 msgctxt "#30070"
 msgid "Mark III"
@@ -323,7 +323,7 @@ msgstr ""
 
 msgctxt "#30075"
 msgid "Specify which region the system is from. For consoles other than the Game Gear, 'PAL' is 50 Hz, while 'NTSC' is 60 Hz. Games may run faster or slower than normal if the incorrect region is selected."
-msgstr ""
+msgstr "Chỉ định vùng của hệ thống. Đối với các máy console ngoài Game Gear, 'PAL' là 50 Hz, còn 'NTSC' là 60 Hz. Trò chơi có thể chạy nhanh hơn hoặc chậm hơn bình thường nếu chọn sai vùng."
 
 msgctxt "#30076"
 msgid "NTSC-U"
@@ -339,7 +339,7 @@ msgstr ""
 
 msgctxt "#30079"
 msgid "Overrides the VDP mode to force it to run at either NTSC 60Hz or PAL 50Hz, regardless of system region."
-msgstr ""
+msgstr "Ghi đè chế độ VDP để bắt buộc chạy ở NTSC 60Hz hoặc PAL 50Hz, bất kể vùng hệ thống."
 
 msgctxt "#30080"
 msgid "Disabled"
@@ -355,11 +355,11 @@ msgstr ""
 
 msgctxt "#30083"
 msgid "Use official BIOS/bootloader for emulated hardware, if present in RetroArch's system directory. Displays console-specific start-up sequence/animation, then runs loaded content."
-msgstr ""
+msgstr "Sử dụng BIOS/bootloader chính thức cho phần cứng giả lập, nếu có trong thư mục hệ thống của RetroArch. Hiển thị trình tự/hoạt cảnh khởi động đặc trưng của máy, sau đó chạy nội dung đã tải."
 
 msgctxt "#30084"
 msgid "When running Sega CD/Mega-CD content, specifies whether to share a single save file between all games from a specific region (Per-BIOS) or to create a separate save file for each game (Per-Game). Note that the Sega CD/Mega-CD has limited internal storage, sufficient only for a handful of titles. To avoid running out of space, the 'Per-Game' setting is recommended."
-msgstr ""
+msgstr "Khi chạy nội dung Sega CD/Mega-CD, xác định có dùng chung một tệp lưu cho tất cả trò chơi cùng vùng (Per-BIOS) hay tạo tệp lưu riêng cho từng trò chơi (Per-Game). Lưu ý: Sega CD/Mega-CD có bộ nhớ trong hạn chế, chỉ đủ cho vài trò chơi. Để tránh hết bộ nhớ, khuyến nghị chọn 'Per-Game'."
 
 msgctxt "#30085"
 msgid "Per-BIOS"
@@ -371,7 +371,7 @@ msgstr ""
 
 msgctxt "#30087"
 msgid "When running Sega CD/Mega-CD content, specifies whether to share a single backup ram cart for all games (Per-Cart) or to create a separate backup ram cart for each game (Per-Game)."
-msgstr ""
+msgstr "Khi chạy nội dung Sega CD/Mega-CD, xác định có dùng chung một cart RAM dự phòng cho tất cả trò chơi (Per-Cart) hay tạo cart RAM dự phòng riêng cho từng trò chơi (Per-Game)."
 
 msgctxt "#30088"
 msgid "Per-Cart"
@@ -379,7 +379,7 @@ msgstr ""
 
 msgctxt "#30089"
 msgid "Sets the backup ram cart size when running Sega CD/Mega-CD content. Useful when setting the backup ram cart to Per-Game to avoid multiple larger cart sizes."
-msgstr ""
+msgstr "Thiết lập dung lượng RAM dự phòng khi chạy nội dung Sega CD/Mega-CD. Hữu ích khi đặt RAM dự phòng theo trò chơi để tránh nhiều dung lượng lớn hơn."
 
 msgctxt "#30090"
 msgid "128Kbit"
@@ -407,7 +407,7 @@ msgstr ""
 
 msgctxt "#30096"
 msgid "Specify which add-on to use for CD audio playback with supported Mega Drive/Genesis games."
-msgstr ""
+msgstr "Chỉ định phụ kiện sử dụng để phát CD audio với các trò chơi Mega Drive/Genesis được hỗ trợ."
 
 msgctxt "#30097"
 msgid "Sega/Mega CD"
@@ -419,11 +419,11 @@ msgstr ""
 
 msgctxt "#30099"
 msgid "None"
-msgstr ""
+msgstr "Không"
 
 msgctxt "#30100"
 msgid "Lock-On Technology is a Mega Drive/Genesis feature that allowed an older game to connect to the pass-through port of a special cartridge for extended or altered gameplay. This option specifies which type of special 'lock-on' cartridge to emulate. A corresponding bios file must be present in RetroArch's system directory."
-msgstr ""
+msgstr "Công nghệ Lock-On là một tính năng của Mega Drive/Genesis cho phép trò chơi cũ kết nối với cổng pass-through của cartridge đặc biệt để mở rộng hoặc thay đổi cách chơi. Tùy chọn này chỉ định loại cartridge Lock-On đặc biệt cần mô phỏng."
 
 msgctxt "#30101"
 msgid "Game Genie"
@@ -443,55 +443,55 @@ msgstr ""
 
 msgctxt "#30105"
 msgid "Change aspect ratio, display cropping, video filter and frame skipping settings."
-msgstr ""
+msgstr "Thay đổi tỷ lệ khung hình, cắt xén màn hình, bộ lọc video và cài đặt bỏ qua khung hình."
 
 msgctxt "#30106"
 msgid "Choose the preferred content aspect ratio. This will only apply when RetroArch's aspect ratio is set to 'Core provided' in the Video settings."
-msgstr ""
+msgstr "Chọn tỷ lệ khung hình ưu tiên cho nội dung. Tùy chọn này chỉ áp dụng khi tỷ lệ khung hình của RetroArch được đặt là “Do trình giả lập cung cấp” trong cài đặt Video."
 
 msgctxt "#30107"
 msgid "Enable this to display the overscan regions at the top/bottom and/or left/right of the screen. These would normally be hidden by the bezel around the edge of a standard-definition television."
-msgstr ""
+msgstr "Bật tùy chọn này để hiển thị vùng overscan ở trên/dưới và trái/phải màn hình. Những vùng này thường bị che bởi viền màn hình Tv chuẩn."
 
 msgctxt "#30108"
 msgid "Top/Bottom"
-msgstr ""
+msgstr "Trên/Dưới"
 
 msgctxt "#30109"
 msgid "Left/Right"
-msgstr ""
+msgstr "Trái/Phải"
 
 msgctxt "#30110"
 msgid "Full"
-msgstr ""
+msgstr "Toàn bộ"
 
 msgctxt "#30111"
 msgid "Cuts off 8 pixels from either the left side of the screen, or both left and right sides when running Master System games."
-msgstr ""
+msgstr "Cắt 8 pixel từ bên trái màn hình, hoặc cả hai bên trái và phải khi chơi game Master System."
 
 msgctxt "#30112"
 msgid "Left Border Only"
-msgstr ""
+msgstr "Chỉ viền bên trái"
 
 msgctxt "#30113"
 msgid "Left & Right Borders"
-msgstr ""
+msgstr "Viền bên trái & phải"
 
 msgctxt "#30114"
 msgid "Forces Game Gear titles to run in SMS mode, with an increased resolution of 256x192. May show additional content, but typically displays a border of corrupt/unwanted image data."
-msgstr ""
+msgstr "Ép các trò Game Gear chạy ở chế độ SMS, với độ phân giải tăng lên 256x192. Có thể hiển thị thêm nội dung, nhưng thường xuất hiện viền chứa dữ liệu hình ảnh lỗi hoặc không mong muốn."
 
 msgctxt "#30115"
 msgid "Apply a video filter to mimic various NTSC TV signals."
-msgstr ""
+msgstr "Áp dụng bộ lọc video để mô phỏng các tín hiệu TV NTSC khác nhau."
 
 msgctxt "#30116"
 msgid "Monochrome"
-msgstr ""
+msgstr "Đơn sắc"
 
 msgctxt "#30117"
 msgid "Composite"
-msgstr ""
+msgstr "Kết hợp"
 
 msgctxt "#30118"
 msgid "S-Video"
@@ -499,51 +499,51 @@ msgstr ""
 
 msgctxt "#30119"
 msgid "RGB"
-msgstr ""
+msgstr "Tín hiệu RGB (đỏ–lục–lam)"
 
 msgctxt "#30120"
 msgid "Apply an image 'ghosting' filter to mimic the display characteristics of the Game Gear and Genesis Nomad LCD panels."
-msgstr ""
+msgstr "Áp dụng bộ lọc ‘bóng ma’ hình ảnh để mô phỏng đặc tính hiển thị của màn hình LCD Game Gear và Genesis Nomad."
 
 msgctxt "#30121"
 msgid "Interlaced Mode 2 allows the Mega Drive/Genesis to output a double height (high resolution) 320x448 image by drawing alternate scan lines each frame (this is used by Sonic the Hedgehog 2 and Combat Cars multiplayer modes). 'Double Field' mimics original hardware, producing a sharp image with flickering/interlacing artifacts. 'Single Field' applies a deinterlacing filter, which stabilizes the image but causes mild blurring."
-msgstr ""
+msgstr "Chế độ xen kẽ 2 cho phép Mega Drive/Genesis xuất hình 320x448 chiều cao kép bằng cách vẽ các dòng quét xen kẽ mỗi khung hình (dùng cho Sonic the Hedgehog 2 và chế độ multiplayer của Combat Cars). “Hai trường” mô phỏng phần cứng gốc, hình sắc nét với nhấp nháy/xen kẽ. “Một trường” áp dụng bộ lọc khử xen kẽ, hình ổn định nhưng hơi mờ."
 
 msgctxt "#30122"
 msgid "Single Field"
-msgstr ""
+msgstr "Một trường"
 
 msgctxt "#30123"
 msgid "Double Field"
-msgstr ""
+msgstr "Hai trường"
 
 msgctxt "#30124"
 msgid "Skip frames to avoid audio buffer under-run (crackling). Improves performance at the expense of visual smoothness. 'Auto' skips frames when advised by the frontend. 'Manual' utilizes the 'Frameskip Threshold (%)' setting."
-msgstr ""
+msgstr "Bỏ qua khung hình để tránh bộ đệm âm thanh chạy dưới mức (tiếng kêu lách tách). Cải thiện hiệu suất với độ mượt mà của hình ảnh. 'Tự động' bỏ qua khung khi giao diện người dùng thông báo. 'Thủ công' sử dụng cài đặt 'Ngưỡng khung hình (%)'."
 
 msgctxt "#30125"
 msgid "Manual"
-msgstr ""
+msgstr "Thủ công"
 
 msgctxt "#30126"
 msgid "When 'Frameskip' is set to 'Manual', specifies the audio buffer occupancy threshold (percentage) below which frames will be skipped. Higher values reduce the risk of crackling by causing frames to be dropped more frequently."
-msgstr ""
+msgstr "Khi 'Bỏ qua khung hình' được đặt thành 'Thủ công', chỉ định ngưỡng chiếm dụng bộ đệm âm thanh (tỷ lệ phần trăm) dưới khung hình nào sẽ bị bỏ qua. Giá trị cao hơn làm giảm nguy cơ giật lag do làm rơi khung thường xuyên hơn."
 
 msgctxt "#30127"
 msgid "Audio"
-msgstr ""
+msgstr "Âm thanh"
 
 msgctxt "#30128"
 msgid "Change audio device settings."
-msgstr ""
+msgstr "Thay đổi cài đặt thiết bị âm thanh."
 
 msgctxt "#30129"
 msgid "Enable emulation of the FM Sound Unit used by certain Sega Mark III/Master System games for enhanced audio output."
-msgstr ""
+msgstr "Bật giả lập FM Sound Unit của một số trò chơi Sega Mark III/Master System để nâng cao âm thanh."
 
 msgctxt "#30130"
 msgid "Select method used to emulate the FM Sound Unit of the Sega Mark III/Master System. 'MAME' option is fast, and runs full speed on most systems. 'Nuked' option is cycle accurate, very high quality, and has substantial CPU requirements."
-msgstr ""
+msgstr "Chọn phương pháp giả lập FM Sound Unit của Sega Mark III/Master System. “MAME” nhanh, chạy đầy đủ tốc độ trên hầu hết hệ thống. “Nuked” chính xác theo chu kỳ, chất lượng cao, yêu cầu CPU lớn."
 
 msgctxt "#30131"
 msgid "MAME"
@@ -555,7 +555,7 @@ msgstr ""
 
 msgctxt "#30133"
 msgid "Select method used to emulate the FM synthesizer (main sound generator) of the Mega Drive/Genesis. 'MAME' options are fast, and run full speed on most systems. 'Nuked' options are cycle accurate, very high quality, and have substantial CPU requirements. The YM2612 chip is used by the original Model 1 Mega Drive/Genesis. The YM3438 is used in later Mega Drive/Genesis revisions."
-msgstr ""
+msgstr "Chọn phương pháp giả lập FM synthesizer của Mega Drive/Genesis. “MAME” nhanh, chạy đầy đủ tốc độ trên hầu hết hệ thống. “Nuked” chính xác theo chu kỳ, chất lượng cao, yêu cầu CPU lớn. Chip YM2612 dùng trong Model 1 gốc. Chip YM3438 dùng trong các bản sau."
 
 msgctxt "#30134"
 msgid "MAME (YM2612)"
@@ -579,7 +579,7 @@ msgstr ""
 
 msgctxt "#30139"
 msgid "Select stereo or mono sound playback."
-msgstr ""
+msgstr "Chọn phát âm thanh stereo hoặc mono."
 
 msgctxt "#30140"
 msgid "Stereo"
@@ -591,7 +591,7 @@ msgstr ""
 
 msgctxt "#30142"
 msgid "Enable a low pass audio filter to better simulate the characteristic sound of a Model 1 Mega Drive/Genesis."
-msgstr ""
+msgstr "Bật bộ lọc âm thấp (Low-Pass) để mô phỏng chính xác âm thanh đặc trưng của Model 1 Mega Drive/Genesis."
 
 msgctxt "#30143"
 msgid "Low-Pass"
@@ -599,23 +599,23 @@ msgstr ""
 
 msgctxt "#30144"
 msgid "Specify the cut-off frequency of the audio low pass filter. A higher value increases the perceived 'strength' of the filter, since a wider range of the high frequency spectrum is attenuated."
-msgstr ""
+msgstr "Xác định tần số cắt của bộ lọc âm thấp. Giá trị cao hơn làm tăng cảm giác “mạnh” của bộ lọc, vì dải tần số cao bị giảm nhiều hơn."
 
 msgctxt "#30145"
 msgid "Set the audio preamplifier level of the emulated SN76496 4-channel Programmable Sound Generator found in the SG-1000, Sega Mark III, Master System, Game Gear and Mega Drive/Genesis."
-msgstr ""
+msgstr "Thiết lập mức tiền khuếch đại của bộ phát âm SN76496 4 kênh giả lập, dùng trong SG-1000, Sega Mark III, Master System, Game Gear và Mega Drive/Genesis."
 
 msgctxt "#30146"
 msgid "Set the audio preamplifier level of the emulated Mega Drive/Genesis FM sound synthesizer or Sega Mark III/Master System FM Sound Unit."
-msgstr ""
+msgstr "Thiết lập mức tiền khuếch đại âm thanh của bộ tổng hợp FM giả lập Mega Drive/Genesis hoặc Sega Mark III/Master System FM Sound Unit."
 
 msgctxt "#30147"
 msgid "Adjust the mixing volume of the emulated CD audio playback output."
-msgstr ""
+msgstr "Điều chỉnh âm lượng trộn của đầu ra âm thanh CD giả lập."
 
 msgctxt "#30148"
 msgid "Adjust the mixing volume of the emulated Sega CD/Mega-CD RF5C164 PCM sound generator output."
-msgstr ""
+msgstr "Điều chỉnh âm lượng trộn của bộ phát âm thanh PCM Sega CD/Mega-CD RF5C164 giả lập."
 
 msgctxt "#30149"
 msgid "Adjust the low range band of the internal audio equalizer."
@@ -631,51 +631,51 @@ msgstr ""
 
 msgctxt "#30152"
 msgid "Input"
-msgstr ""
+msgstr "Đều khiển"
 
 msgctxt "#30153"
 msgid "Change light gun and/or mouse input settings."
-msgstr ""
+msgstr "Thay đổi cài đặt nhập liệu Súng quang và chuột."
 
 msgctxt "#30154"
 msgid "Use a mouse-controlled 'Light Gun' or 'Touchscreen' input."
-msgstr ""
+msgstr "Sử dụng 'Súng ánh sang' điều khiển bằng chuột hoặc màn hình cảm ứng."
 
 msgctxt "#30155"
 msgid "Light Gun"
-msgstr ""
+msgstr "Súng quang"
 
 msgctxt "#30156"
 msgid "Touchscreen"
-msgstr ""
+msgstr "Màn hình cảm ứng"
 
 msgctxt "#30157"
 msgid "Display light gun crosshairs when using the MD Menacer, MD Justifiers and MS Light Phaser input device types."
-msgstr ""
+msgstr "Hiển thị tâm ngắm Light Gun khi dùng thiết bị MD Menacer, MD Justifiers và MS Light Phaser."
 
 msgctxt "#30158"
 msgid "Inverts the Y-axis of the MD Mouse input device type."
-msgstr ""
+msgstr "Đảo trục Y của thiết bị chuột MD."
 
 msgctxt "#30159"
 msgid "Emulation Hacks"
-msgstr ""
+msgstr "Thủ thuật giả lập"
 
 msgctxt "#30160"
 msgid "Change processor overclocking and emulation accuracy settings that affect low-level performance and compatibility."
-msgstr ""
+msgstr "Thay đổi cài đặt ép xung bộ xử lý và độ chính xác giả lập ảnh hưởng đến hiệu năng cấp thấp và khả năng tương thích."
 
 msgctxt "#30161"
 msgid "Removes the original sprite-per-scanline hardware limit. This reduces flickering but can cause visual glitches, as some games exploit the hardware limit to generate special effects."
-msgstr ""
+msgstr "Bỏ giới hạn phần cứng sprite/trên mỗi scanline gốc. Giúp giảm nhấp nháy nhưng có thể gây lỗi hình ảnh, vì một số trò chơi tận dụng giới hạn phần cứng này để tạo hiệu ứng đặc biệt."
 
 msgctxt "#30162"
 msgid "Allows each individual cell to be scrolled vertically, instead of 16px 2-cell, by averaging out with the vscroll value of the neighbouring cell. This hack only applies to few games that use 2-cell vertical scroll mode."
-msgstr ""
+msgstr "Cho phép mỗi ô riêng lẻ cuộn dọc, thay vì cuộn 2 ô 16px, bằng cách lấy trung bình với giá trị cuộn dọc của ô lân cận. Hack này chỉ áp dụng cho một số trò chơi dùng chế độ cuộn dọc 2 ô."
 
 msgctxt "#30163"
 msgid "Only when Enhanced per-tile vertical scroll is enabled. Adjusts the limit of the vertical scroll enhancement. When the vscroll difference between neighbouring tiles is bigger than this limit, the enhancement is disabled."
-msgstr ""
+msgstr "Chỉ khi Cuộn dọc nâng cao theo từng ô được bật. Điều chỉnh giới hạn của tính năng cuộn dọc nâng cao. Khi sự khác biệt cuộn dọc giữa các ô lân cận lớn hơn giới hạn này, tính năng sẽ bị vô hiệu."
 
 msgctxt "#30164"
 msgid "Overclock the emulated CPU. Can reduce slowdown, but may cause glitches."
@@ -751,111 +751,111 @@ msgstr ""
 
 msgctxt "#30182"
 msgid "Emulate system lock-ups that occur on real hardware when performing illegal address access. This should only be disabled when playing certain demos and homebrew that rely on illegal behavior for correct operation."
-msgstr ""
+msgstr "Giả lập hiện tượng khóa hệ thống xảy ra trên phần cứng thật khi truy cập địa chỉ không hợp lệ. Chỉ nên tắt khi chơi một số demo hoặc homebrew dựa vào hành vi không hợp lệ để hoạt động đúng."
 
 msgctxt "#30183"
 msgid "The Mega Drive/Genesis main CPU (Motorola 68000) generates an Address Error exception (crash) when attempting to perform unaligned memory access. Enabling this will simulate this behavior. It should only be disabled when playing ROM hacks, since these are typically developed using less accurate emulators and may rely on invalid RAM access for correct operation."
-msgstr ""
+msgstr "CPU chính Mega Drive/Genesis (Motorola 68000) sinh ra lỗi ngoại lệ Địa chỉ (crash) khi cố gắng truy cập bộ nhớ không thẳng hàng. Bật tùy chọn này sẽ mô phỏng hành vi đó. Chỉ nên tắt khi chơi ROM hack, vì các ROM hack thường được phát triển với trình giả lập ít chính xác hơn và có thể dựa vào truy cập RAM không hợp lệ để chạy đúng."
 
 msgctxt "#30184"
 msgid "Simulate original CD hardware latency when initiating a read or seeking to a specific location on loaded disc. This is required by a few CD games that crash if CD data is available too soon and also fixes CD audio desync issues in some games. Disabling this can be useful with MSU-MD games as it makes CD audio tracks loops more seamless."
-msgstr ""
+msgstr "Mô phỏng độ trễ phần cứng CD gốc khi đọc hoặc tìm đến vị trí cụ thể trên đĩa. Cần thiết cho một số trò chơi CD bị crash nếu dữ liệu CD có sẵn quá sớm và cũng sửa lỗi lệch nhạc CD trong một số trò chơi. Tắt tùy chọn này có thể hữu ích với trò chơi MSU-MD, giúp các track nhạc CD lặp mượt hơn."
 
 msgctxt "#30185"
 msgid "Load CD image to memory on startup. CHD supported only. Restart Required."
-msgstr ""
+msgstr "Tải hình ảnh CD vào bộ nhớ khi khởi động. Chỉ hỗ trợ CHD. Cần khởi động lại."
 
 msgctxt "#30186"
 msgid "Advanced Channel Volume Settings"
-msgstr ""
+msgstr "Tùy chỉnh cài đặt kênh âm thanh"
 
 msgctxt "#30187"
 msgid "Change the volume of individual hardware audio channels."
-msgstr ""
+msgstr "Thay đổi âm lượng của từng kênh âm thanh phần cứng riêng lẻ."
 
 msgctxt "#30188"
 msgid "Show Advanced Audio Volume Settings (Reopen menu)"
-msgstr ""
+msgstr "Hiển thị cài đặt âm lượng nâng cao (Mở lại menu)"
 
 msgctxt "#30189"
 msgid "Enable configuration of low-level audio channel parameters. NOTE: Quick Menu must be toggled for this setting to take effect."
-msgstr ""
+msgstr "Bật cấu hình các thông số kênh âm thanh cấp thấp. LƯU Ý: Cần mở lại Menu Nhanh để thiết lập có hiệu lực."
 
 msgctxt "#30190"
 msgid "Reduce the volume of the PSG Tone Channel 0."
-msgstr ""
+msgstr "Giảm âm lượng kênh Tone PSG 0."
 
 msgctxt "#30191"
 msgid "Reduce the volume of the PSG Tone Channel 1."
-msgstr ""
+msgstr "Giảm âm lượng kênh Tone PSG 1."
 
 msgctxt "#30192"
 msgid "Reduce the volume of the PSG Tone Channel 2."
-msgstr ""
+msgstr "Giảm âm lượng của Kênh Âm PSG 2."
 
 msgctxt "#30193"
 msgid "Reduce the volume of the PSG Noise Channel 3."
-msgstr ""
+msgstr "Giảm âm lượng của Kênh Tiếng Ồn PSG 3."
 
 msgctxt "#30194"
 msgid "Reduce the volume of the Mega Drive/Genesis FM Channel 0. Only works with MAME FM emulators."
-msgstr ""
+msgstr "Giảm âm lượng của Kênh FM Mega Drive/Genesis 0. Chỉ hoạt động với các trình giả lập MAME FM."
 
 msgctxt "#30195"
 msgid "Reduce the volume of the Mega Drive/Genesis FM Channel 1. Only works with MAME FM emulators."
-msgstr ""
+msgstr "Giảm âm lượng của Kênh FM Mega Drive/Genesis 1. Chỉ hoạt động với các trình giả lập MAME FM."
 
 msgctxt "#30196"
 msgid "Reduce the volume of the Mega Drive/Genesis FM Channel 2. Only works with MAME FM emulators."
-msgstr ""
+msgstr "Giảm âm lượng của Kênh FM Mega Drive/Genesis 2. Chỉ hoạt động với các trình giả lập MAME FM."
 
 msgctxt "#30197"
 msgid "Reduce the volume of the Mega Drive/Genesis FM Channel 3. Only works with MAME FM emulators."
-msgstr ""
+msgstr "Giảm âm lượng của Kênh FM Mega Drive/Genesis 3. Chỉ hoạt động với các trình giả lập MAME FM."
 
 msgctxt "#30198"
 msgid "Reduce the volume of the Mega Drive/Genesis FM Channel 4. Only works with MAME FM emulators."
-msgstr ""
+msgstr "Giảm âm lượng của Kênh FM Mega Drive/Genesis 4. Chỉ hoạt động với các trình giả lập MAME FM."
 
 msgctxt "#30199"
 msgid "Reduce the volume of the Mega Drive/Genesis FM Channel 5. Only works with MAME FM emulators."
-msgstr ""
+msgstr "Giảm âm lượng kênh 5 FM của Mega Drive/Genesis. Chỉ hoạt động với các trình giả lập MAME FM."
 
 msgctxt "#30200"
 msgid "Reduce the volume of the Master System FM Channel 0."
-msgstr ""
+msgstr "Giảm âm lượng kênh 0 FM của Master System."
 
 msgctxt "#30201"
 msgid "Reduce the volume of the Master System FM Channel 1."
-msgstr ""
+msgstr "Giảm âm lượng kênh 1 FM của Master System."
 
 msgctxt "#30202"
 msgid "Reduce the volume of the Master System FM Channel 2."
-msgstr ""
+msgstr "Giảm âm lượng kênh 2 FM của Master System."
 
 msgctxt "#30203"
 msgid "Reduce the volume of the Master System FM Channel 3."
-msgstr ""
+msgstr "Giảm âm lượng kênh 3 FM của Master System."
 
 msgctxt "#30204"
 msgid "Reduce the volume of the Master System FM Channel 4."
-msgstr ""
+msgstr "Giảm âm lượng kênh 4 FM của Master System."
 
 msgctxt "#30205"
 msgid "Reduce the volume of the Master System FM Channel 5."
-msgstr ""
+msgstr "Giảm âm lượng kênh 5 FM của Master System."
 
 msgctxt "#30206"
 msgid "Reduce the volume of the Master System FM Channel 6."
-msgstr ""
+msgstr "Giảm âm lượng kênh 6 FM của Master System."
 
 msgctxt "#30207"
 msgid "Reduce the volume of the Master System FM Channel 7."
-msgstr ""
+msgstr "Giảm âm lượng của Kênh 7 Master System FM."
 
 msgctxt "#30208"
 msgid "Reduce the volume of the Master System FM Channel 8."
-msgstr ""
+msgstr "Giảm âm lượng của Kênh 8 Master System FM."
 
 msgctxt "#30209"
 msgid "NTSC PAR"
