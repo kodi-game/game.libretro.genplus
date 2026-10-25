@@ -1,1 +1,1 @@
-genplus https://github.com/libretro/Genesis-Plus-GX/archive/aa74d79634cd230f65cce4180e92688e53883d2f.tar.gz
+genplus https://github.com/libretro/Genesis-Plus-GX/archive/60bee4c724859710ce05672239e5b601ad01382e.tar.gz

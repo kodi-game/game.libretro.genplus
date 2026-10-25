@@ -203,17 +203,17 @@ msgstr "68K-adressfel"
 #, fuzzy
 msgctxt "#30041"
 msgid "PSG Tone Channel 0 Volume %"
-msgstr "Volym för PSG Tone-kanal 0 i %"
+msgstr "Volym för PSG:s tonkanal 0 i %"
 
 #, fuzzy
 msgctxt "#30042"
 msgid "PSG Tone Channel 1 Volume %"
-msgstr "Volym för PSG Tone-kanal 1 i %"
+msgstr "Volym för PSG:s tonkanal 1 i %"
 
 #, fuzzy
 msgctxt "#30043"
 msgid "PSG Tone Channel 2 Volume %"
-msgstr "Volym för PSG Tone-kanal 2 i %"
+msgstr "Volym för PSG:s tonkanal 2 i %"
 
 #, fuzzy
 msgctxt "#30044"
@@ -818,15 +818,15 @@ msgstr "Aktiverar konfiguration av parametrar för lågnivå-ljudkanaler. OBS: S
 
 msgctxt "#30190"
 msgid "Reduce the volume of the PSG Tone Channel 0."
-msgstr "Sänk volymen för PSG Tone-kanal 0."
+msgstr "Sänk volymen för PSG:s tonkanal 0."
 
 msgctxt "#30191"
 msgid "Reduce the volume of the PSG Tone Channel 1."
-msgstr "Sänk volymen för PSG Tone-kanal 1."
+msgstr "Sänk volymen för PSG:s tonkanal 1."
 
 msgctxt "#30192"
 msgid "Reduce the volume of the PSG Tone Channel 2."
-msgstr "Sänk volymen för PSG Tone-kanal 2."
+msgstr "Sänk volymen för PSG:s tonkanal 2."
 
 msgctxt "#30193"
 msgid "Reduce the volume of the PSG Noise Channel 3."

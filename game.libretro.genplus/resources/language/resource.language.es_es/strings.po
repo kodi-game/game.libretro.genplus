@@ -283,7 +283,7 @@ msgstr "Cambia las opciones del hardware base, la región, su BIOS y el archivo 
 
 msgctxt "#30065"
 msgid "Runs loaded content with a specific emulated console. 'Auto' will select the most appropriate system for the current game."
-msgstr "Ejecuta el contenido cargado utilizando una consola emulada concreta. «Selección automática» seleccionará el sistema más adecuado para cada juego."
+msgstr "Ejecuta el contenido cargado utilizando una consola emulada concreta. Selección automática seleccionará el sistema más adecuado para cada juego."
 
 msgctxt "#30066"
 msgid "Auto"
@@ -359,7 +359,7 @@ msgstr "Utiliza un cargador de arranque o BIOS oficiales para la emulación si s
 
 msgctxt "#30084"
 msgid "When running Sega CD/Mega-CD content, specifies whether to share a single save file between all games from a specific region (Per-BIOS) or to create a separate save file for each game (Per-Game). Note that the Sega CD/Mega-CD has limited internal storage, sufficient only for a handful of titles. To avoid running out of space, the 'Per-Game' setting is recommended."
-msgstr "Al ejecutar contenidos para Mega-CD/Sega CD, especifica si se debe compartir un archivo de guardado entre todos los juegos de la misma región («Una por BIOS») o si se debe crear un archivo de guardado individual para cada juego («Una por cada juego»). Nota: la Mega-CD/Sega CD tiene un almacenamiento interno limitado, suficiente para unos pocos títulos. Se recomienda seleccionar «Una por cada juego» para que no te quedes sin espacio libre."
+msgstr "Al ejecutar contenidos para Mega-CD/Sega CD, especifica si se debe compartir un archivo de guardado entre todos los juegos de la misma región (Una por BIOS) o si se debe crear un archivo de guardado individual para cada juego (Una por cada juego). Nota: la Mega-CD/Sega CD tiene un almacenamiento interno limitado, suficiente para unos pocos títulos. Se recomienda seleccionar Una por cada juego para que no te quedes sin espacio libre."
 
 msgctxt "#30085"
 msgid "Per-BIOS"
@@ -371,7 +371,7 @@ msgstr "Uno por cada juego"
 
 msgctxt "#30087"
 msgid "When running Sega CD/Mega-CD content, specifies whether to share a single backup ram cart for all games (Per-Cart) or to create a separate backup ram cart for each game (Per-Game)."
-msgstr "Al ejecutar contenidos para Mega-CD/Sega CD, especifica si se debe compartir un cartucho de RAM para guardados entre todos los juegos de la misma región («Una por cartucho») o si se debe crear un archivo de guardado individual para cada juego («Una por cada juego»)."
+msgstr "Al ejecutar contenidos para Mega-CD/Sega CD, especifica si se debe compartir un cartucho de RAM para guardados entre todos los juegos de la misma región (Una por cartucho) o si se debe crear un archivo de guardado individual para cada juego (Una por cada juego)."
 
 msgctxt "#30088"
 msgid "Per-Cart"
@@ -423,7 +423,7 @@ msgstr "No compartir"
 
 msgctxt "#30100"
 msgid "Lock-On Technology is a Mega Drive/Genesis feature that allowed an older game to connect to the pass-through port of a special cartridge for extended or altered gameplay. This option specifies which type of special 'lock-on' cartridge to emulate. A corresponding bios file must be present in RetroArch's system directory."
-msgstr "La tecnología Lock-On/de ensamblaje es una característica de Mega Drive/Genesis que permitía a un juego antiguo conectarse a la ranura de un cartucho especial para alterar o ampliar su contenido. Esta opción especifica el tipo concreto de ensamblaje o «Lock-On» emulado. Es necesario incluir el archivo de la BIOS correspondiente en el directorio del sistema de RetroArch."
+msgstr "La tecnología Lock-On/de ensamblaje es una característica de Mega Drive/Genesis que permitía a un juego antiguo conectarse a la ranura de un cartucho especial para alterar o ampliar su contenido. Esta opción especifica el tipo concreto de ensamblaje o Lock-On emulado. Es necesario incluir el archivo de la BIOS correspondiente en el directorio del sistema de RetroArch."
 
 msgctxt "#30101"
 msgid "Game Genie"
@@ -447,7 +447,7 @@ msgstr "Cambia las opciones de relación de aspecto, recorte de imagen, filtros 
 
 msgctxt "#30106"
 msgid "Choose the preferred content aspect ratio. This will only apply when RetroArch's aspect ratio is set to 'Core provided' in the Video settings."
-msgstr "Selecciona la relación de aspecto del contenido. Esta opción solo surtirá efecto cuando la relación de aspecto de RetroArch, en el apartado de ajustes de Vídeo, esté configurada como «Asignada por el núcleo»."
+msgstr "Selecciona la relación de aspecto del contenido. Esta opción solo surtirá efecto cuando la relación de aspecto de RetroArch, en el apartado de ajustes de Vídeo, esté configurada como Asignada por el núcleo."
 
 msgctxt "#30107"
 msgid "Enable this to display the overscan regions at the top/bottom and/or left/right of the screen. These would normally be hidden by the bezel around the edge of a standard-definition television."
@@ -503,11 +503,11 @@ msgstr ""
 
 msgctxt "#30120"
 msgid "Apply an image 'ghosting' filter to mimic the display characteristics of the Game Gear and Genesis Nomad LCD panels."
-msgstr "Aplica un filtro de efecto fantasma («ghosting») a la imagen para simular las características de los paneles LCD de Game Gear y Nomad."
+msgstr "Aplica un filtro de efecto fantasma (\"ghosting\") a la imagen para simular las características de los paneles LCD de Game Gear y Nomad."
 
 msgctxt "#30121"
 msgid "Interlaced Mode 2 allows the Mega Drive/Genesis to output a double height (high resolution) 320x448 image by drawing alternate scan lines each frame (this is used by Sonic the Hedgehog 2 and Combat Cars multiplayer modes). 'Double Field' mimics original hardware, producing a sharp image with flickering/interlacing artifacts. 'Single Field' applies a deinterlacing filter, which stabilizes the image but causes mild blurring."
-msgstr "El modo de entrelazado de vídeo 2 permite a la Mega Drive/Genesis generar una imagen que duplica su altura original a 320x448 (alta resolución) dibujando líneas de barrido alternativas en cada fotograma (usado por los modos multijugador de Sonic the Hedgehog 2 y de Combat Cars). «Dos campos» imita el hardware original: produce una imagen nítida con artefactos de parpadeos o de entrelazado. «Un campo» aplica un filtro de desentrelazado para estabilizar la imagen, pero la hará algo borrosa."
+msgstr "El modo de entrelazado de vídeo 2 permite a la Mega Drive/Genesis generar una imagen que duplica su altura original a 320x448 (alta resolución) dibujando líneas de barrido alternativas en cada fotograma (usado por los modos multijugador de Sonic the Hedgehog 2 y de Combat Cars). Dos campos imita el hardware original: produce una imagen nítida con artefactos de parpadeos o de entrelazado. Un campo aplica un filtro de desentrelazado para estabilizar la imagen, pero la hará algo borrosa."
 
 msgctxt "#30122"
 msgid "Single Field"
@@ -543,7 +543,7 @@ msgstr "Activa la emulación de la unidad de sonido FM que usan algunos juegos c
 
 msgctxt "#30130"
 msgid "Select method used to emulate the FM Sound Unit of the Sega Mark III/Master System. 'MAME' option is fast, and runs full speed on most systems. 'Nuked' option is cycle accurate, very high quality, and has substantial CPU requirements."
-msgstr "Selecciona el método con el que emular la unidad de sonido FM de la Sega Mark III/Master System. «MAME» es rápido y se ejecuta a la máxima velocidad en la mayoría de sistemas. «Nuked» ofrece una emulación precisa, con una calidad y requisitos de CPU elevados."
+msgstr "Selecciona el método con el que emular la unidad de sonido FM de la Sega Mark III/Master System. MAME es rápido y se ejecuta a la máxima velocidad en la mayoría de sistemas. Nuked ofrece una emulación precisa, con una calidad y requisitos de CPU elevados."
 
 msgctxt "#30131"
 msgid "MAME"
@@ -599,7 +599,7 @@ msgstr "Paso bajo"
 
 msgctxt "#30144"
 msgid "Specify the cut-off frequency of the audio low pass filter. A higher value increases the perceived 'strength' of the filter, since a wider range of the high frequency spectrum is attenuated."
-msgstr "Especifica el umbral de frecuencias del filtro de paso bajo de audio. Un valor más elevado aumentará la «fuerza» percibida del filtro, atenuando un mayor rango de frecuencias altas."
+msgstr "Especifica el umbral de frecuencias del filtro de paso bajo de audio. Un valor más elevado aumentará la \"fuerza\" percibida del filtro, atenuando un mayor rango de frecuencias altas."
 
 msgctxt "#30145"
 msgid "Set the audio preamplifier level of the emulated SN76496 4-channel Programmable Sound Generator found in the SG-1000, Sega Mark III, Master System, Game Gear and Mega Drive/Genesis."
@@ -635,15 +635,15 @@ msgstr "Entrada"
 
 msgctxt "#30153"
 msgid "Change light gun and/or mouse input settings."
-msgstr "Cambia las opciones de las pistolas de luz o la entrada del ratón."
+msgstr "Configura la entrada de las lightguns (pistolas de luz), o la entrada del ratón."
 
 msgctxt "#30154"
 msgid "Use a mouse-controlled 'Light Gun' or 'Touchscreen' input."
-msgstr "Utiliza un ratón o una pantalla táctil para controlar una pistola de luz."
+msgstr "Utiliza un ratón o una pantalla táctil para controlar una lightgun."
 
 msgctxt "#30155"
 msgid "Light Gun"
-msgstr "Pistola de luz"
+msgstr "Lightgun"
 
 msgctxt "#30156"
 msgid "Touchscreen"
@@ -651,7 +651,7 @@ msgstr "Pantalla táctil"
 
 msgctxt "#30157"
 msgid "Display light gun crosshairs when using the MD Menacer, MD Justifiers and MS Light Phaser input device types."
-msgstr "Muestra los puntos de mira de las pistolas de luz al utilizar los dispositivos de entrada MD Menacer, MD Justifier y MS Light Phaser."
+msgstr "Muestra los puntos de mira de las lightguns al utilizar los dispositivos de entrada MD Menacer, MD Justifier y MS Light Phaser."
 
 msgctxt "#30158"
 msgid "Inverts the Y-axis of the MD Mouse input device type."
@@ -671,11 +671,11 @@ msgstr "Elimina el límite de sprites por líneas de barrido que tenía el hardw
 
 msgctxt "#30162"
 msgid "Allows each individual cell to be scrolled vertically, instead of 16px 2-cell, by averaging out with the vscroll value of the neighbouring cell. This hack only applies to few games that use 2-cell vertical scroll mode."
-msgstr "Permite que cada celda individual pueda desplazarse en vertical de forma fluida en vez de hacerlo por parejas de 16 píxeles, haciendo un promedio del valor «vscroll» de las celdas colindantes. Este arreglo solo afecta a unos pocos juegos que utilizan el modo de desplazamiento vertical por parejas de dos celdas."
+msgstr "Permite que cada celda individual pueda desplazarse en vertical de forma fluida en vez de hacerlo por parejas de 16 píxeles, haciendo un promedio del valor \"vscroll\" de las celdas colindantes. Este arreglo solo afecta a unos pocos juegos que utilizan el modo de desplazamiento vertical por parejas de dos celdas."
 
 msgctxt "#30163"
 msgid "Only when Enhanced per-tile vertical scroll is enabled. Adjusts the limit of the vertical scroll enhancement. When the vscroll difference between neighbouring tiles is bigger than this limit, the enhancement is disabled."
-msgstr "Esta opción solo se aplicará si la mejora del desplazamiento vertical de «tiles» está activada. Ajusta el límite de esta mejora. Cuando la diferencia del valor «vscroll» entre celdas colindantes sea superior a este límite, se desactivará la mejora."
+msgstr "Esta opción solo se aplicará si la mejora del desplazamiento vertical de tiles está activada. Ajusta el límite de esta mejora. Cuando la diferencia del valor \"vscroll\" entre celdas colindantes sea superior a este límite, se desactivará la mejora."
 
 msgctxt "#30164"
 msgid "Overclock the emulated CPU. Can reduce slowdown, but may cause glitches."
@@ -1247,7 +1247,7 @@ msgstr ""
 
 #~ msgctxt "#30014"
 #~ msgid "LCD Ghosting Filter"
-#~ msgstr "Filtro de efecto fantasma («ghosting») de LCD"
+#~ msgstr "Filtro de efecto fantasma (\"ghosting\") de LCD"
 
 #~ msgctxt "#30015"
 #~ msgid "Interlaced Mode 2 Output"
@@ -1415,11 +1415,11 @@ msgstr ""
 
 #~ msgctxt "#30031"
 #~ msgid "Light Gun Input"
-#~ msgstr "Entrada de pistola de luz"
+#~ msgstr "Entrada de lightguns (pistolas de luz)"
 
 #~ msgctxt "#30032"
 #~ msgid "Show Light Gun Crosshair"
-#~ msgstr "Mostrar punto de mira de las pistolas de luz"
+#~ msgstr "Mostrar punto de mira de lightguns"
 
 #~ msgctxt "#30033"
 #~ msgid "Invert Mouse Y-Axis"
@@ -1431,11 +1431,11 @@ msgstr ""
 
 #~ msgctxt "#30035"
 #~ msgid "Enhanced per-tile vertical scroll"
-#~ msgstr "Mejorar desplazamiento vertical de «tiles»"
+#~ msgstr "Mejorar desplazamiento vertical de tiles"
 
 #~ msgctxt "#30036"
 #~ msgid "Enhanced per-tile vertical scroll limit"
-#~ msgstr "Límite de la mejora del desplazamiento vertical de «tiles»"
+#~ msgstr "Límite de la mejora del desplazamiento vertical de tiles"
 
 #~ msgctxt "#30037"
 #~ msgid "CPU Speed"

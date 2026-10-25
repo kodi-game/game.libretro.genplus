@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <addon id="game.libretro.genplus"
 		name="Sega - MS/GG/MD/CD (Genesis Plus GX)"
-		version="1.7.4.85"
+		version="1.7.4.86"
 		provider-name="Charles McDonald, Eke-Eke">
 	<requires>
 		<import addon="game.libretro" version="1.0.0"/>
@@ -20,6 +20,7 @@
 		<supports_standalone>false</supports_standalone>
 		<supports_disc_control>true</supports_disc_control>
 		<libretro_core>genesis_plus_gx_libretro</libretro_core>
+		<savestate_features>deterministic</savestate_features>
 	</extension>
 	<extension point="xbmc.addon.metadata">
 		<license>Non-commercial</license>
