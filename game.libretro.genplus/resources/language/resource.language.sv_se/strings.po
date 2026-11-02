@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: game.libretro.genplus\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: 2017-02-04 09:56i\n"
-"PO-Revision-Date: 2025-05-08 14:37+0000\n"
+"PO-Revision-Date: 2026-11-02 20:50+0000\n"
 "Last-Translator: Daniel Nylander <daniel@danielnylander.se>\n"
 "Language-Team: Swedish <https://kodi.weblate.cloud/projects/kodi-add-ons-game/game-libretro-genplus/sv_se/>\n"
 "Language: sv_se\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.11.3\n"
+"X-Generator: Weblate 2026.10.1\n"
 
 msgctxt "Addon Summary"
 msgid "Sega - MS/GG/MD/CD (Genesis Plus GX)"
@@ -45,40 +45,34 @@ msgctxt "#30004"
 msgid "CD System BRAM (Requires Restart)"
 msgstr "CD-System BRAM (Kräver omstart)"
 
-#, fuzzy
 msgctxt "#30005"
 msgid "CD Backup Cart BRAM (Requires Restart)"
-msgstr "CD Backup Cart BRAM (kräver omstart)"
+msgstr "BRAM för CD-säkerhetskassett (kräver omstart)"
 
-#, fuzzy
 msgctxt "#30006"
 msgid "CD Backup Cart BRAM Size (Requires Restart)"
-msgstr "CD Backup Cart BRAM-storlek (kräver omstart)"
+msgstr "BRAM-storlek för CD-säkerhetskassett (kräver omstart)"
 
 msgctxt "#30007"
 msgid "CD add-on (MD mode) (Requires Restart)"
 msgstr "CD-tillägg (MD-läge) (kräver omstart)"
 
-#, fuzzy
 msgctxt "#30008"
 msgid "Cartridge Lock-On"
 msgstr "Kassettlåsning"
 
-#, fuzzy
 msgctxt "#30009"
 msgid "Core-Provided Aspect Ratio"
-msgstr "Kärnspecifikt bildformat"
+msgstr "Bildförhållande från kärnan"
 
 msgctxt "#30010"
 msgid "Borders"
 msgstr "Ramar"
 
-#, fuzzy
 msgctxt "#30011"
 msgid "Hide Master System Side Borders"
-msgstr "Dölj sidokanter för Master System"
+msgstr "Dölj sidokanterna för Master System"
 
-#, fuzzy
 msgctxt "#30012"
 msgid "Game Gear Extended Screen"
 msgstr "Utökad skärm för Game Gear"
@@ -87,15 +81,13 @@ msgctxt "#30013"
 msgid "Blargg NTSC Filter"
 msgstr "Blargg NTSC-filter"
 
-#, fuzzy
 msgctxt "#30014"
 msgid "LCD Ghosting Filter"
-msgstr "Filter för LCD-efterbilder"
+msgstr "LCD-eftersläpningsfilter"
 
-#, fuzzy
 msgctxt "#30015"
 msgid "Interlaced Mode 2 Output"
-msgstr "Utmatning med interlaced läge 2"
+msgstr "Utmatning för sammanflätat läge 2"
 
 msgctxt "#30016"
 msgid "Frameskip"
@@ -129,15 +121,13 @@ msgctxt "#30023"
 msgid "Low-Pass Filter %"
 msgstr "Lågpassfilter %"
 
-#, fuzzy
 msgctxt "#30024"
 msgid "PSG Preamp Level"
-msgstr "PSG-förförstärkarens nivå"
+msgstr "PSG-förförstärkningsnivå"
 
-#, fuzzy
 msgctxt "#30025"
 msgid "FM Preamp Level"
-msgstr "FM-förförstärkarnivå"
+msgstr "FM-förförstärkningsnivå"
 
 msgctxt "#30026"
 msgid "CD-DA Volume"
@@ -159,7 +149,6 @@ msgctxt "#30030"
 msgid "EQ High"
 msgstr "EQ Hög"
 
-#, fuzzy
 msgctxt "#30031"
 msgid "Light Gun Input"
 msgstr "Inmatning för ljuspistol"
@@ -168,25 +157,21 @@ msgctxt "#30032"
 msgid "Show Light Gun Crosshair"
 msgstr "Visa hårkors för ljuspistol"
 
-#, fuzzy
 msgctxt "#30033"
 msgid "Invert Mouse Y-Axis"
 msgstr "Invertera musens Y-axel"
 
-#, fuzzy
 msgctxt "#30034"
 msgid "Remove Per-Line Sprite Limit"
-msgstr "Ta bort blockfigursgräns per rad"
+msgstr "Ta bort spritegräns per rad"
 
-#, fuzzy
 msgctxt "#30035"
 msgid "Enhanced per-tile vertical scroll"
-msgstr "Förbättrad vertikal rullning per ruta"
+msgstr "Utökad vertikal rullning per ruta"
 
-#, fuzzy
 msgctxt "#30036"
 msgid "Enhanced per-tile vertical scroll limit"
-msgstr "Förbättrad vertikal rullningsgräns per ruta"
+msgstr "Gräns för utökad vertikal rullning per ruta"
 
 msgctxt "#30037"
 msgid "CPU Speed"
@@ -200,106 +185,86 @@ msgctxt "#30039"
 msgid "68K Address Error"
 msgstr "68K-adressfel"
 
-#, fuzzy
 msgctxt "#30041"
 msgid "PSG Tone Channel 0 Volume %"
-msgstr "Volym för PSG:s tonkanal 0 i %"
+msgstr "Volym för PSG-tonkanal 0 (%)"
 
-#, fuzzy
 msgctxt "#30042"
 msgid "PSG Tone Channel 1 Volume %"
-msgstr "Volym för PSG:s tonkanal 1 i %"
+msgstr "Volym för PSG-tonkanal 1 (%)"
 
-#, fuzzy
 msgctxt "#30043"
 msgid "PSG Tone Channel 2 Volume %"
-msgstr "Volym för PSG:s tonkanal 2 i %"
+msgstr "Volym för PSG-tonkanal 2 (%)"
 
-#, fuzzy
 msgctxt "#30044"
 msgid "PSG Noise Channel 3 Volume %"
-msgstr "Volym för PSG Noise-kanal 3 i %"
+msgstr "Volym för PSG-bruskanal 3 (%)"
 
-#, fuzzy
 msgctxt "#30045"
 msgid "Mega Drive/Genesis FM Channel 0 Volume %"
-msgstr "Volym för Mega Drive/Genesis FM-kanal 0 i %"
+msgstr "Volym för Mega Drive/Genesis FM-kanal 0 (%)"
 
-#, fuzzy
 msgctxt "#30046"
 msgid "Mega Drive/Genesis FM Channel 1 Volume %"
-msgstr "Volym för Mega Drive/Genesis FM-kanal 1 i %"
+msgstr "Volym för Mega Drive/Genesis FM-kanal 1 (%)"
 
-#, fuzzy
 msgctxt "#30047"
 msgid "Mega Drive/Genesis FM Channel 2 Volume %"
-msgstr "Volym för Mega Drive/Genesis FM-kanal 2 i %"
+msgstr "Volym för Mega Drive/Genesis FM-kanal 2 (%)"
 
-#, fuzzy
 msgctxt "#30048"
 msgid "Mega Drive/Genesis FM Channel 3 Volume %"
-msgstr "Volym för Mega Drive/Genesis FM-kanal 3 i %"
+msgstr "Volym för Mega Drive/Genesis FM-kanal 3 (%)"
 
-#, fuzzy
 msgctxt "#30049"
 msgid "Mega Drive/Genesis FM Channel 4 Volume %"
-msgstr "Volym för Mega Drive/Genesis FM-kanal 4 i %"
+msgstr "Volym för Mega Drive/Genesis FM-kanal 4 (%)"
 
-#, fuzzy
 msgctxt "#30050"
 msgid "Mega Drive/Genesis FM Channel 5 Volume %"
-msgstr "Volym för Mega Drive/Genesis FM-kanal 5 i %"
+msgstr "Volym för Mega Drive/Genesis FM-kanal 5 (%)"
 
-#, fuzzy
 msgctxt "#30051"
 msgid "Master System FM (YM2413) Channel 0 Volume %"
-msgstr "Volym för Master System FM-kanal 0 (YM2413) i %"
+msgstr "Volym för Master System FM-kanal 0 (YM2413) (%)"
 
-#, fuzzy
 msgctxt "#30052"
 msgid "Master System FM (YM2413) Channel 1 Volume %"
-msgstr "Volym för Master System FM-kanal 1 (YM2413) i %"
+msgstr "Volym för Master System FM-kanal 1 (YM2413) (%)"
 
-#, fuzzy
 msgctxt "#30053"
 msgid "Master System FM (YM2413) Channel 2 Volume %"
-msgstr "Volym för Master System FM-kanal 2 (YM2413) i %"
+msgstr "Volym för Master System FM-kanal 2 (YM2413) (%)"
 
-#, fuzzy
 msgctxt "#30054"
 msgid "Master System FM (YM2413) Channel 3 Volume %"
-msgstr "Volym för Master System FM-kanal 3 (YM2413) i %"
+msgstr "Volym för Master System FM-kanal 3 (YM2413) (%)"
 
-#, fuzzy
 msgctxt "#30055"
 msgid "Master System FM (YM2413) Channel 4 Volume %"
-msgstr "Volym för Master System FM-kanal 4 (YM2413) i %"
+msgstr "Volym för Master System FM-kanal 4 (YM2413) (%)"
 
-#, fuzzy
 msgctxt "#30056"
 msgid "Master System FM (YM2413) Channel 5 Volume %"
-msgstr "Volym för Master System FM-kanal 5 (YM2413) i %"
+msgstr "Volym för Master System FM-kanal 5 (YM2413) (%)"
 
-#, fuzzy
 msgctxt "#30057"
 msgid "Master System FM (YM2413) Channel 6 Volume %"
-msgstr "Volym för Master System FM-kanal 6 (YM2413) i %"
+msgstr "Volym för Master System FM-kanal 6 (YM2413) (%)"
 
-#, fuzzy
 msgctxt "#30058"
 msgid "Master System FM (YM2413) Channel 7 Volume %"
-msgstr "Volym för Master System FM-kanal 7 (YM2413) i %"
+msgstr "Volym för Master System FM-kanal 7 (YM2413) (%)"
 
-#, fuzzy
 msgctxt "#30059"
 msgid "Master System FM (YM2413) Channel 8 Volume %"
-msgstr "Volym för Master System FM-kanal 8 (YM2413) i %"
+msgstr "Volym för Master System FM-kanal 8 (YM2413) (%)"
 
 msgctxt "#30060"
 msgid "Force VDP Mode"
 msgstr "Tvinga VDP-läge"
 
-#, fuzzy
 msgctxt "#30061"
 msgid "CD Access Time"
 msgstr "CD-åtkomsttid"
@@ -310,7 +275,7 @@ msgstr "CD-avbildningscache"
 
 msgctxt "#30063"
 msgid "System"
-msgstr ""
+msgstr "System"
 
 msgctxt "#30064"
 msgid "Change base hardware selection, region, BIOS and Sega CD/Mega-CD save file settings."
@@ -322,39 +287,39 @@ msgstr "Kör inläst innehåll med en specifik emulerad konsol. ”Auto” välj
 
 msgctxt "#30066"
 msgid "Auto"
-msgstr ""
+msgstr "Automatiskt"
 
 msgctxt "#30067"
 msgid "SG-1000"
-msgstr ""
+msgstr "SG-1000"
 
 msgctxt "#30068"
 msgid "SG-1000 II"
-msgstr ""
+msgstr "SG-1000 II"
 
 msgctxt "#30069"
 msgid "SG-1000 II + RAM Ext."
-msgstr ""
+msgstr "SG-1000 II + RAM-utbyggnad"
 
 msgctxt "#30070"
 msgid "Mark III"
-msgstr ""
+msgstr "Mark III"
 
 msgctxt "#30071"
 msgid "Master System"
-msgstr ""
+msgstr "Master System"
 
 msgctxt "#30072"
 msgid "Master System II"
-msgstr ""
+msgstr "Master System II"
 
 msgctxt "#30073"
 msgid "Game Gear"
-msgstr ""
+msgstr "Game Gear"
 
 msgctxt "#30074"
 msgid "Mega Drive/Genesis"
-msgstr ""
+msgstr "Mega Drive/Genesis"
 
 msgctxt "#30075"
 msgid "Specify which region the system is from. For consoles other than the Game Gear, 'PAL' is 50 Hz, while 'NTSC' is 60 Hz. Games may run faster or slower than normal if the incorrect region is selected."
@@ -362,15 +327,15 @@ msgstr "Ange vilken region systemet kommer från. För andra konsoler än Game G
 
 msgctxt "#30076"
 msgid "NTSC-U"
-msgstr ""
+msgstr "NTSC-U"
 
 msgctxt "#30077"
 msgid "PAL"
-msgstr ""
+msgstr "PAL"
 
 msgctxt "#30078"
 msgid "NTSC-J"
-msgstr ""
+msgstr "NTSC-J"
 
 msgctxt "#30079"
 msgid "Overrides the VDP mode to force it to run at either NTSC 60Hz or PAL 50Hz, regardless of system region."
@@ -378,15 +343,15 @@ msgstr "Åsidosätter VDP-läget för att tvinga det att köras med antingen NTS
 
 msgctxt "#30080"
 msgid "Disabled"
-msgstr ""
+msgstr "Inaktiverad"
 
 msgctxt "#30081"
 msgid "NTSC (60Hz)"
-msgstr ""
+msgstr "NTSC (60 Hz)"
 
 msgctxt "#30082"
 msgid "PAL (50Hz)"
-msgstr ""
+msgstr "PAL (50 Hz)"
 
 msgctxt "#30083"
 msgid "Use official BIOS/bootloader for emulated hardware, if present in RetroArch's system directory. Displays console-specific start-up sequence/animation, then runs loaded content."
@@ -398,7 +363,7 @@ msgstr "När du kör Sega CD/Mega-CD-innehåll anger du om en enda sparfil ska d
 
 msgctxt "#30085"
 msgid "Per-BIOS"
-msgstr ""
+msgstr "Per BIOS"
 
 msgctxt "#30086"
 msgid "Per-Game"
@@ -418,27 +383,27 @@ msgstr "Ställer in storleken på backup-ramkortet när du kör Sega CD/Mega-CD-
 
 msgctxt "#30090"
 msgid "128Kbit"
-msgstr ""
+msgstr "128 kbit"
 
 msgctxt "#30091"
 msgid "256Kbit"
-msgstr ""
+msgstr "256 kbit"
 
 msgctxt "#30092"
 msgid "512Kbit"
-msgstr ""
+msgstr "512 kbit"
 
 msgctxt "#30093"
 msgid "1Mbit"
-msgstr ""
+msgstr "1 Mbit"
 
 msgctxt "#30094"
 msgid "2Mbit"
-msgstr ""
+msgstr "2 Mbit"
 
 msgctxt "#30095"
 msgid "4Mbit"
-msgstr ""
+msgstr "4 Mbit"
 
 msgctxt "#30096"
 msgid "Specify which add-on to use for CD audio playback with supported Mega Drive/Genesis games."
@@ -446,11 +411,11 @@ msgstr "Ange vilket tillägg som ska användas för uppspelning av CD-ljud med M
 
 msgctxt "#30097"
 msgid "Sega/Mega CD"
-msgstr ""
+msgstr "Sega/Mega CD"
 
 msgctxt "#30098"
 msgid "MegaSD"
-msgstr ""
+msgstr "MegaSD"
 
 msgctxt "#30099"
 msgid "None"
@@ -462,19 +427,19 @@ msgstr "Lock-On Technology är en Mega Drive/Genesis-funktion som gjorde det mö
 
 msgctxt "#30101"
 msgid "Game Genie"
-msgstr ""
+msgstr "Game Genie"
 
 msgctxt "#30102"
 msgid "Action Replay (Pro)"
-msgstr ""
+msgstr "Action Replay (Pro)"
 
 msgctxt "#30103"
 msgid "Sonic & Knuckles"
-msgstr ""
+msgstr "Sonic & Knuckles"
 
 msgctxt "#30104"
 msgid "Video"
-msgstr ""
+msgstr "Video"
 
 msgctxt "#30105"
 msgid "Change aspect ratio, display cropping, video filter and frame skipping settings."
@@ -498,7 +463,7 @@ msgstr "Vänster/Höger"
 
 msgctxt "#30110"
 msgid "Full"
-msgstr ""
+msgstr "Full"
 
 msgctxt "#30111"
 msgid "Cuts off 8 pixels from either the left side of the screen, or both left and right sides when running Master System games."
@@ -530,11 +495,11 @@ msgstr "Komposit"
 
 msgctxt "#30118"
 msgid "S-Video"
-msgstr ""
+msgstr "S-Video"
 
 msgctxt "#30119"
 msgid "RGB"
-msgstr ""
+msgstr "RGB"
 
 msgctxt "#30120"
 msgid "Apply an image 'ghosting' filter to mimic the display characteristics of the Game Gear and Genesis Nomad LCD panels."
@@ -582,11 +547,11 @@ msgstr "Välj metod som används för att emulera FM-ljudenheten i Sega Mark III
 
 msgctxt "#30131"
 msgid "MAME"
-msgstr ""
+msgstr "MAME"
 
 msgctxt "#30132"
 msgid "Nuked"
-msgstr ""
+msgstr "Nuked"
 
 msgctxt "#30133"
 msgid "Select method used to emulate the FM synthesizer (main sound generator) of the Mega Drive/Genesis. 'MAME' options are fast, and run full speed on most systems. 'Nuked' options are cycle accurate, very high quality, and have substantial CPU requirements. The YM2612 chip is used by the original Model 1 Mega Drive/Genesis. The YM3438 is used in later Mega Drive/Genesis revisions."
@@ -594,23 +559,23 @@ msgstr "Välj metod som används för att emulera FM-syntesen (huvudljudgenerato
 
 msgctxt "#30134"
 msgid "MAME (YM2612)"
-msgstr ""
+msgstr "MAME (YM2612)"
 
 msgctxt "#30135"
 msgid "MAME (ASIC YM3438)"
-msgstr ""
+msgstr "MAME (ASIC YM3438)"
 
 msgctxt "#30136"
 msgid "MAME (Enhanced YM3438)"
-msgstr ""
+msgstr "MAME (förbättrad YM3438)"
 
 msgctxt "#30137"
 msgid "Nuked (YM2612)"
-msgstr ""
+msgstr "Nuked (YM2612)"
 
 msgctxt "#30138"
 msgid "Nuked (YM3438)"
-msgstr ""
+msgstr "Nuked (YM3438)"
 
 msgctxt "#30139"
 msgid "Select stereo or mono sound playback."
@@ -618,11 +583,11 @@ msgstr "Välj ljuduppspelning i stereo eller mono."
 
 msgctxt "#30140"
 msgid "Stereo"
-msgstr ""
+msgstr "Stereo"
 
 msgctxt "#30141"
 msgid "Mono"
-msgstr ""
+msgstr "Mono"
 
 msgctxt "#30142"
 msgid "Enable a low pass audio filter to better simulate the characteristic sound of a Model 1 Mega Drive/Genesis."
@@ -654,15 +619,15 @@ msgstr "Justera mixningsvolymen för den emulerade Sega CD/Mega-CD RF5C164 PCM-l
 
 msgctxt "#30149"
 msgid "Adjust the low range band of the internal audio equalizer."
-msgstr ""
+msgstr "Justera det låga frekvensbandet i den interna ljudequalizern."
 
 msgctxt "#30150"
 msgid "Adjust the middle range band of the internal audio equalizer."
-msgstr ""
+msgstr "Justera mellanregistret i den interna ljudequalizern."
 
 msgctxt "#30151"
 msgid "Adjust the high range band of the internal audio equalizer."
-msgstr ""
+msgstr "Justera det höga frekvensbandet i den interna ljudequalizern."
 
 msgctxt "#30152"
 msgid "Input"
@@ -714,75 +679,75 @@ msgstr "Endast när Förbättrad vertikal rullning per ruta är aktiverat. Juste
 
 msgctxt "#30164"
 msgid "Overclock the emulated CPU. Can reduce slowdown, but may cause glitches."
-msgstr ""
+msgstr "Överklocka den emulerade CPU:n. Kan minska inbromsning, men kan orsaka fel."
 
 msgctxt "#30165"
 msgid "100%"
-msgstr ""
+msgstr "100 %"
 
 msgctxt "#30166"
 msgid "125%"
-msgstr ""
+msgstr "125 %"
 
 msgctxt "#30167"
 msgid "150%"
-msgstr ""
+msgstr "150 %"
 
 msgctxt "#30168"
 msgid "175%"
-msgstr ""
+msgstr "175 %"
 
 msgctxt "#30169"
 msgid "200%"
-msgstr ""
+msgstr "200 %"
 
 msgctxt "#30170"
 msgid "225%"
-msgstr ""
+msgstr "225 %"
 
 msgctxt "#30171"
 msgid "250%"
-msgstr ""
+msgstr "250 %"
 
 msgctxt "#30172"
 msgid "275%"
-msgstr ""
+msgstr "275 %"
 
 msgctxt "#30173"
 msgid "300%"
-msgstr ""
+msgstr "300 %"
 
 msgctxt "#30174"
 msgid "325%"
-msgstr ""
+msgstr "325 %"
 
 msgctxt "#30175"
 msgid "350%"
-msgstr ""
+msgstr "350 %"
 
 msgctxt "#30176"
 msgid "375%"
-msgstr ""
+msgstr "375 %"
 
 msgctxt "#30177"
 msgid "400%"
-msgstr ""
+msgstr "400 %"
 
 msgctxt "#30178"
 msgid "425%"
-msgstr ""
+msgstr "425 %"
 
 msgctxt "#30179"
 msgid "450%"
-msgstr ""
+msgstr "450 %"
 
 msgctxt "#30180"
 msgid "475%"
-msgstr ""
+msgstr "475 %"
 
 msgctxt "#30181"
 msgid "500%"
-msgstr ""
+msgstr "500 %"
 
 msgctxt "#30182"
 msgid "Emulate system lock-ups that occur on real hardware when performing illegal address access. This should only be disabled when playing certain demos and homebrew that rely on illegal behavior for correct operation."
@@ -894,23 +859,23 @@ msgstr "Sänk volymen på Master System FM-kanal 8."
 
 msgctxt "#30209"
 msgid "NTSC PAR"
-msgstr ""
+msgstr "NTSC PAR"
 
 msgctxt "#30210"
 msgid "PAL PAR"
-msgstr ""
+msgstr "PAL PAR"
 
 msgctxt "#30211"
 msgid "4:3"
-msgstr ""
+msgstr "4:3"
 
 msgctxt "#30212"
 msgid "Uncorrected"
-msgstr ""
+msgstr "Okorrigerat"
 
 msgctxt "#30213"
 msgid "EQ"
-msgstr ""
+msgstr "EQ"
 
 #~ msgctxt "#30000"
 #~ msgid "Settings"
