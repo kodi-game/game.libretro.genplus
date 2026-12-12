@@ -31,23 +31,23 @@ msgstr "Un ringraziamento speciale a twinaphex per il backport dei miglioramenti
 
 msgctxt "#30001"
 msgid "System Hardware"
-msgstr "Hardware di sistema"
+msgstr "Hardware Di Sistema"
 
 msgctxt "#30002"
 msgid "System Region"
-msgstr "Regione di sistema"
+msgstr "Regione Di Sistema"
 
 msgctxt "#30003"
 msgid "System Boot ROM"
-msgstr "ROM di avvio di sistema"
+msgstr "ROM Di Avvio Di Sistema"
 
 msgctxt "#30004"
 msgid "CD System BRAM (Requires Restart)"
-msgstr "BRAM del sistema CD (riavvio richiesto)"
+msgstr "BRAM Del Sistema Cd (Richiede Il Riavvio)"
 
 msgctxt "#30005"
 msgid "CD Backup Cart BRAM (Requires Restart)"
-msgstr "BRAM della cartuccia di backup CD (riavvio richiesto)"
+msgstr "BRAM Del Carrello Di Backup Del CD (Richiede Il Riavvio)"
 
 msgctxt "#30006"
 msgid "CD Backup Cart BRAM Size (Requires Restart)"
@@ -63,7 +63,7 @@ msgstr "Cartuccia lock-on"
 
 msgctxt "#30009"
 msgid "Core-Provided Aspect Ratio"
-msgstr "Proporzioni fornite dal core"
+msgstr "Rapporto Dimensioni fornito dal Core"
 
 msgctxt "#30010"
 msgid "Borders"
@@ -71,15 +71,15 @@ msgstr "Bordi"
 
 msgctxt "#30011"
 msgid "Hide Master System Side Borders"
-msgstr "Nascondi i bordi laterali del Master System"
+msgstr "Nascondi Bordi Laterali Del Sistema Principale"
 
 msgctxt "#30012"
 msgid "Game Gear Extended Screen"
-msgstr "Schermo esteso Game Gear"
+msgstr "Game Gear Schermo esteso"
 
 msgctxt "#30013"
 msgid "Blargg NTSC Filter"
-msgstr "Filtro NTSC Blargg"
+msgstr "Filtro Blargg NTSC"
 
 msgctxt "#30014"
 msgid "LCD Ghosting Filter"
@@ -91,11 +91,11 @@ msgstr "Uscita modalità interlacciata 2"
 
 msgctxt "#30016"
 msgid "Frameskip"
-msgstr "Salto fotogrammi"
+msgstr "Salta fotogramma"
 
 msgctxt "#30017"
 msgid "Frameskip Threshold (%)"
-msgstr "Soglia di salto fotogrammi (%)"
+msgstr "Soglia salto fotogrammi (%)"
 
 msgctxt "#30018"
 msgid "Master System FM (YM2413)"
@@ -151,7 +151,7 @@ msgstr "EQ alti"
 
 msgctxt "#30031"
 msgid "Light Gun Input"
-msgstr "Ingresso pistola ottica"
+msgstr "Ingresso Pistola Ottica"
 
 msgctxt "#30032"
 msgid "Show Light Gun Crosshair"
@@ -167,11 +167,11 @@ msgstr "Rimuovi limite di sprite per riga"
 
 msgctxt "#30035"
 msgid "Enhanced per-tile vertical scroll"
-msgstr "Scorrimento verticale per tile migliorato"
+msgstr "Scorrimento verticale per piastrelle migliorato"
 
 msgctxt "#30036"
 msgid "Enhanced per-tile vertical scroll limit"
-msgstr "Limite dello scorrimento verticale per tile migliorato"
+msgstr "Limite di scorrimento verticale migliorato per tile"
 
 msgctxt "#30037"
 msgid "CPU Speed"
@@ -179,7 +179,7 @@ msgstr "Velocità CPU"
 
 msgctxt "#30038"
 msgid "System Lock-Ups"
-msgstr "Blocchi di sistema"
+msgstr "Blocchi Di Sistema"
 
 msgctxt "#30039"
 msgid "68K Address Error"
@@ -199,67 +199,67 @@ msgstr "Volume % del Tono PSG del Canale 2"
 
 msgctxt "#30044"
 msgid "PSG Noise Channel 3 Volume %"
-msgstr "Volume % del rumore PSG del canale 3"
+msgstr "Volume % del Tono PSG del Canale 3"
 
 msgctxt "#30045"
 msgid "Mega Drive/Genesis FM Channel 0 Volume %"
-msgstr "Volume % del canale FM 0 del Mega Drive/Genesis"
+msgstr "Volume % del Mega Drive/Genesis FM Canale 0"
 
 msgctxt "#30046"
 msgid "Mega Drive/Genesis FM Channel 1 Volume %"
-msgstr "Volume % del canale FM 1 del Mega Drive/Genesis"
+msgstr "Volume % del Mega Drive/Genesis FM Canale 1"
 
 msgctxt "#30047"
 msgid "Mega Drive/Genesis FM Channel 2 Volume %"
-msgstr "Volume % del canale FM 2 del Mega Drive/Genesis"
+msgstr "Volume % del Mega Drive/Genesis FM Canale 2"
 
 msgctxt "#30048"
 msgid "Mega Drive/Genesis FM Channel 3 Volume %"
-msgstr "Volume % del canale FM 3 del Mega Drive/Genesis"
+msgstr "Volume % del Mega Drive/Genesis FM Canale 3"
 
 msgctxt "#30049"
 msgid "Mega Drive/Genesis FM Channel 4 Volume %"
-msgstr "Volume % del canale FM 4 del Mega Drive/Genesis"
+msgstr "Volume % del Mega Drive/Genesis FM Canale 4"
 
 msgctxt "#30050"
 msgid "Mega Drive/Genesis FM Channel 5 Volume %"
-msgstr "Volume % del canale FM 5 del Mega Drive/Genesis"
+msgstr "Volume % del Mega Drive/Genesis FM Canale 5"
 
 msgctxt "#30051"
 msgid "Master System FM (YM2413) Channel 0 Volume %"
-msgstr "Volume % del canale FM 0 del Master System (YM2413)"
+msgstr "Volume % del Master System FM (YM2413) del Canale 0"
 
 msgctxt "#30052"
 msgid "Master System FM (YM2413) Channel 1 Volume %"
-msgstr "Volume % del canale FM 1 del Master System (YM2413)"
+msgstr "Volume % del Master System FM (YM2413) del Canale 1"
 
 msgctxt "#30053"
 msgid "Master System FM (YM2413) Channel 2 Volume %"
-msgstr "Volume % del canale FM 2 del Master System (YM2413)"
+msgstr "Volume % del Master System FM (YM2413) del Canale 2"
 
 msgctxt "#30054"
 msgid "Master System FM (YM2413) Channel 3 Volume %"
-msgstr "Volume % del canale FM 3 del Master System (YM2413)"
+msgstr "Volume % del Master System FM (YM2413) del Canale 3"
 
 msgctxt "#30055"
 msgid "Master System FM (YM2413) Channel 4 Volume %"
-msgstr "Volume % del canale FM 4 del Master System (YM2413)"
+msgstr "Volume % del Master System FM (YM2413) del Canale 4"
 
 msgctxt "#30056"
 msgid "Master System FM (YM2413) Channel 5 Volume %"
-msgstr "Volume % del canale FM 5 del Master System (YM2413)"
+msgstr "Volume % del Master System FM (YM2413) del Canale 5"
 
 msgctxt "#30057"
 msgid "Master System FM (YM2413) Channel 6 Volume %"
-msgstr "Volume % del canale FM 6 del Master System (YM2413)"
+msgstr "Volume % del Master System FM (YM2413) del Canale 6"
 
 msgctxt "#30058"
 msgid "Master System FM (YM2413) Channel 7 Volume %"
-msgstr "Volume % del canale FM 7 del Master System (YM2413)"
+msgstr "Volume % del Master System FM (YM2413) del Canale 7"
 
 msgctxt "#30059"
 msgid "Master System FM (YM2413) Channel 8 Volume %"
-msgstr "Volume % del canale FM 8 del Master System (YM2413)"
+msgstr "Volume % del Master System FM (YM2413) del Canale 8"
 
 msgctxt "#30060"
 msgid "Force VDP Mode"
@@ -267,11 +267,11 @@ msgstr "Forza Modalità VDP"
 
 msgctxt "#30061"
 msgid "CD Access Time"
-msgstr "Tempo di accesso CD"
+msgstr "Tempo Di Accesso Cd"
 
 msgctxt "#30062"
 msgid "CD Image Cache"
-msgstr "Cache immagine CD"
+msgstr "Cache Immagine CD"
 
 msgctxt "#30063"
 msgid "System"
@@ -279,7 +279,7 @@ msgstr "Sistema"
 
 msgctxt "#30064"
 msgid "Change base hardware selection, region, BIOS and Sega CD/Mega-CD save file settings."
-msgstr "Cambia la selezione dell'hardware di base, la regione, il BIOS e le impostazioni dei file di salvataggio del Sega CD/Mega-CD."
+msgstr "Cambia la selezione hardware di base, regione, BIOS e Sega CD/Mega-CD impostazioni di salvataggio dei file."
 
 msgctxt "#30065"
 msgid "Runs loaded content with a specific emulated console. 'Auto' will select the most appropriate system for the current game."
@@ -323,7 +323,7 @@ msgstr "Mega Drive/Genesis"
 
 msgctxt "#30075"
 msgid "Specify which region the system is from. For consoles other than the Game Gear, 'PAL' is 50 Hz, while 'NTSC' is 60 Hz. Games may run faster or slower than normal if the incorrect region is selected."
-msgstr "Specifica la regione da cui proviene il sistema. Per console diverse dal Game Gear, 'PAL' è 50 Hz, mentre 'NTSC' è 60 Hz. I giochi possono essere più veloci o più lenti del normale se si seleziona la regione sbagliata."
+msgstr "Specifica la regione da cui proviene il sistema. Per console diverse dal Game Gear, 'PAL' è 50 hz mentre 'NTSC' è 60 hz. I giochi possono essere più veloci o più lenti del normale se la regione errata è selezionata."
 
 msgctxt "#30076"
 msgid "NTSC-U"
@@ -339,7 +339,7 @@ msgstr "NTSC-J"
 
 msgctxt "#30079"
 msgid "Overrides the VDP mode to force it to run at either NTSC 60Hz or PAL 50Hz, regardless of system region."
-msgstr "Sostituisce la modalità VDP per forzarla a funzionare a NTSC 60Hz o PAL 50Hz, indipendentemente dalla regione del sistema."
+msgstr "Sostituisce la modalità VDP per forzarla a funzionare sia a NTSC 60Hz che a PAL 50Hz, indipendentemente dalla regione del sistema."
 
 msgctxt "#30080"
 msgid "Disabled"
@@ -355,11 +355,11 @@ msgstr "PAL (50Hz)"
 
 msgctxt "#30083"
 msgid "Use official BIOS/bootloader for emulated hardware, if present in RetroArch's system directory. Displays console-specific start-up sequence/animation, then runs loaded content."
-msgstr "Usa il BIOS/bootloader ufficiale per l'hardware emulato, se presente nella cartella di sistema di RetroArch. Mostra la sequenza/animazione di avvio specifica della console, quindi esegue il contenuto caricato."
+msgstr "Usa BIOS/bootloader ufficiale per l'hardware emulato, se presente nella directory di sistema di RetroArch. Visualizza la sequenza di avvio/animazione specifica della console, quindi esegue il contenuto caricato."
 
 msgctxt "#30084"
 msgid "When running Sega CD/Mega-CD content, specifies whether to share a single save file between all games from a specific region (Per-BIOS) or to create a separate save file for each game (Per-Game). Note that the Sega CD/Mega-CD has limited internal storage, sufficient only for a handful of titles. To avoid running out of space, the 'Per-Game' setting is recommended."
-msgstr "Quando si esegue contenuto Sega CD/Mega-CD, specifica se condividere un unico file di salvataggio tra tutti i giochi di una regione (Per BIOS) o creare un file di salvataggio separato per ogni gioco (Per gioco). Nota: il Sega CD/Mega-CD ha una memoria interna limitata, sufficiente solo per pochi titoli. Per evitare di esaurire lo spazio, si consiglia l'impostazione 'Per gioco'."
+msgstr "Quando si esegue il contenuto di Sega CD/Mega-CD, specifica se condividere un singolo file di salvataggio tra tutti i giochi di una regione specifica (Per-BIOS) o creare un file di salvataggio separato per ogni partita (Per-Game). Si noti che il CD Sega / Mega-CD ha una limitata memoria interna, sufficiente solo per una manciata di titoli. Per evitare di esaurire lo spazio, si raccomanda l'impostazione 'Per-Game'."
 
 msgctxt "#30085"
 msgid "Per-BIOS"
@@ -371,15 +371,15 @@ msgstr "Per gioco"
 
 msgctxt "#30087"
 msgid "When running Sega CD/Mega-CD content, specifies whether to share a single backup ram cart for all games (Per-Cart) or to create a separate backup ram cart for each game (Per-Game)."
-msgstr "Quando si esegue contenuto Sega CD/Mega-CD, specifica se condividere un'unica cartuccia di RAM di backup per tutti i giochi (Per cartuccia) o creare una cartuccia di RAM di backup separata per ogni gioco (Per gioco)."
+msgstr "Quando si esegue il contenuto di Sega CD/Mega-CD, specifica se condividere un singolo carrello di ram di backup per tutti i giochi (Per-Cartuccia) o creare un carrello di ram di backup separato per ogni partita (Per-Gioco)."
 
 msgctxt "#30088"
 msgid "Per-Cart"
-msgstr "Per cartuccia"
+msgstr "Per-Cartuccia"
 
 msgctxt "#30089"
 msgid "Sets the backup ram cart size when running Sega CD/Mega-CD content. Useful when setting the backup ram cart to Per-Game to avoid multiple larger cart sizes."
-msgstr "Imposta la dimensione della cartuccia di RAM di backup quando si esegue contenuto Sega CD/Mega-CD. Utile quando la cartuccia è impostata su Per gioco, per evitare più cartucce di grandi dimensioni."
+msgstr "Imposta la dimensione del carrello del ram di backup quando si esegue Sega CD/Mega-CD contenuto. Utile quando si imposta il carrello del ram di backup su Per-Game per evitare più dimensioni del carrello più grandi."
 
 msgctxt "#30090"
 msgid "128Kbit"
@@ -407,7 +407,7 @@ msgstr "4Mbit"
 
 msgctxt "#30096"
 msgid "Specify which add-on to use for CD audio playback with supported Mega Drive/Genesis games."
-msgstr "Specifica quale espansione usare per la riproduzione dell'audio CD con i giochi Mega Drive/Genesis supportati."
+msgstr "Specifica quale componente aggiuntivo usare per la riproduzione di CD audio con i giochi Mega Drive/Genesis supportati."
 
 msgctxt "#30097"
 msgid "Sega/Mega CD"
@@ -423,7 +423,7 @@ msgstr "Nessuno"
 
 msgctxt "#30100"
 msgid "Lock-On Technology is a Mega Drive/Genesis feature that allowed an older game to connect to the pass-through port of a special cartridge for extended or altered gameplay. This option specifies which type of special 'lock-on' cartridge to emulate. A corresponding bios file must be present in RetroArch's system directory."
-msgstr "Lock-On Technology è una funzione del Mega Drive/Genesis che permetteva a un gioco più vecchio di collegarsi alla porta pass-through di una cartuccia speciale per un gameplay esteso o alterato. Questa opzione specifica quale tipo di cartuccia speciale 'lock-on' emulare. Nella cartella di sistema di RetroArch deve essere presente il file BIOS corrispondente."
+msgstr "Lock-On Technology è una funzione Mega Drive/Genesis che ha permesso a un gioco più vecchio di connettersi alla porta pass-through di una cartuccia speciale per un gioco esteso o alterato. Questa opzione specifica il tipo di cartuccia speciale 'lock-on' da emulare. Un file bios corrispondente deve essere presente nella directory di sistema di RetroArch."
 
 msgctxt "#30101"
 msgid "Game Genie"
@@ -447,27 +447,27 @@ msgstr "Cambia le proporzioni, il ritaglio, il filtro video e le impostazioni di
 
 msgctxt "#30106"
 msgid "Choose the preferred content aspect ratio. This will only apply when RetroArch's aspect ratio is set to 'Core provided' in the Video settings."
-msgstr "Scegli le proporzioni preferite del contenuto. Si applica solo quando le proporzioni di RetroArch sono impostate su 'Fornito dal core' nelle impostazioni Video."
+msgstr "Definisce la proporzione scelta per il rapporto d'aspetto. Questo valore viene applicato correttamente solo se il rapporto d'aspetto nelle Impostazioni Video di RetroArch è configurato su 'Fornito dal Core'."
 
 msgctxt "#30107"
 msgid "Enable this to display the overscan regions at the top/bottom and/or left/right of the screen. These would normally be hidden by the bezel around the edge of a standard-definition television."
-msgstr "Abilita questa opzione per mostrare le regioni di overscan in alto/in basso e/o a sinistra/destra dello schermo. Normalmente sarebbero nascoste dalla cornice intorno al bordo di un televisore a definizione standard."
+msgstr "Abilita questa opzione per visualizzare le regioni di sovrascrittura in alto/in basso e/o a sinistra/destra dello schermo. Questi sarebbero normalmente nascosti dalla lunetta intorno al bordo di un televisore a definizione standard."
 
 msgctxt "#30108"
 msgid "Top/Bottom"
-msgstr "Alto/basso"
+msgstr "Alto/Basso"
 
 msgctxt "#30109"
 msgid "Left/Right"
-msgstr "Sinistra/destra"
+msgstr "Sinistra/Destra"
 
 msgctxt "#30110"
 msgid "Full"
-msgstr "Completo"
+msgstr "Pieno"
 
 msgctxt "#30111"
 msgid "Cuts off 8 pixels from either the left side of the screen, or both left and right sides when running Master System games."
-msgstr "Taglia 8 pixel dal lato sinistro dello schermo, oppure da entrambi i lati sinistro e destro, quando si eseguono giochi Master System."
+msgstr "Taglia 8 pixel da entrambi i lati sinistro dello schermo, o entrambi i lati sinistro e destro quando si eseguono i giochi Master System."
 
 msgctxt "#30112"
 msgid "Left Border Only"
@@ -475,15 +475,15 @@ msgstr "Solo Bordo Sinistro"
 
 msgctxt "#30113"
 msgid "Left & Right Borders"
-msgstr "Bordi sinistro e destro"
+msgstr "Bordi Sinistra E Destra"
 
 msgctxt "#30114"
 msgid "Forces Game Gear titles to run in SMS mode, with an increased resolution of 256x192. May show additional content, but typically displays a border of corrupt/unwanted image data."
-msgstr "Forza i titoli Game Gear a funzionare in modalità SMS, con una risoluzione maggiore di 256x192. Può mostrare contenuti aggiuntivi, ma in genere visualizza un bordo di dati immagine corrotti/indesiderati."
+msgstr "Forza i titoli di Game Gear a funzionare in modalità SMS, con una risoluzione aumentata di 256x192. Può mostrare contenuti aggiuntivi, ma in genere visualizza un bordo di dati di immagine corrotti / indesiderati."
 
 msgctxt "#30115"
 msgid "Apply a video filter to mimic various NTSC TV signals."
-msgstr "Applica un filtro video per imitare vari segnali TV NTSC."
+msgstr "Applicare un filtro video per imitare vari segnali TV NTSC."
 
 msgctxt "#30116"
 msgid "Monochrome"
@@ -503,11 +503,11 @@ msgstr "RGB"
 
 msgctxt "#30120"
 msgid "Apply an image 'ghosting' filter to mimic the display characteristics of the Game Gear and Genesis Nomad LCD panels."
-msgstr "Applica un filtro immagine di 'ghosting' per imitare le caratteristiche di visualizzazione dei pannelli LCD di Game Gear e Genesis Nomad."
+msgstr "Applicare un filtro immagine \"ghosting\" per imitare le caratteristiche di visualizzazione dei pannelli LCD di Game Gear e Genesis Nomad."
 
 msgctxt "#30121"
 msgid "Interlaced Mode 2 allows the Mega Drive/Genesis to output a double height (high resolution) 320x448 image by drawing alternate scan lines each frame (this is used by Sonic the Hedgehog 2 and Combat Cars multiplayer modes). 'Double Field' mimics original hardware, producing a sharp image with flickering/interlacing artifacts. 'Single Field' applies a deinterlacing filter, which stabilizes the image but causes mild blurring."
-msgstr "La modalità interlacciata 2 permette al Mega Drive/Genesis di produrre un'immagine a doppia altezza (alta risoluzione) 320x448 disegnando a ogni fotogramma le linee di scansione alternate (la usano le modalità multiplayer di Sonic the Hedgehog 2 e Combat Cars). 'Doppio campo' imita l'hardware originale, producendo un'immagine nitida con artefatti di sfarfallio/interlacciamento. 'Campo singolo' applica un filtro di deinterlacciamento, che stabilizza l'immagine ma provoca una lieve sfocatura."
+msgstr "La modalità interlacciata 2 permette al Mega Drive/Genesis di produrre un'immagine a doppia altezza (alta risoluzione) 320x448 disegnando linee di scansione alternative ogni fotogramma (questo è usato da Sonic il riccio 2 e Combat Cars modalità multiplayer). 'Double Field' imita l'hardware originale, producendo un'immagine nitida con artefatti sfarfallanti/interlacciati. 'Campo singolo' applica un filtro di deinterlacciamento, che stabilizza l'immagine ma provoca una lieve sfocatura."
 
 msgctxt "#30122"
 msgid "Single Field"
@@ -519,7 +519,7 @@ msgstr "Doppio Campo"
 
 msgctxt "#30124"
 msgid "Skip frames to avoid audio buffer under-run (crackling). Improves performance at the expense of visual smoothness. 'Auto' skips frames when advised by the frontend. 'Manual' utilizes the 'Frameskip Threshold (%)' setting."
-msgstr "Salta i fotogrammi per evitare la sottoesecuzione del buffer audio (crackling). Migliora le prestazioni a scapito della fluidità visiva. 'Auto' salta i fotogrammi quando consigliato dal frontend. 'Manuale' utilizza l'impostazione 'Soglia di salto fotogrammi (%)'."
+msgstr "Salta i fotogrammi per evitare la sottoesecuzione del buffer audio (crackling). Migliora le prestazioni a scapito della fluidità visiva. 'Auto' salta i quadri quando consigliato dal frontend. 'Manuale' utilizza l'impostazione 'Frameskip Threshold (%)'."
 
 msgctxt "#30125"
 msgid "Manual"
@@ -527,7 +527,7 @@ msgstr "Manuale"
 
 msgctxt "#30126"
 msgid "When 'Frameskip' is set to 'Manual', specifies the audio buffer occupancy threshold (percentage) below which frames will be skipped. Higher values reduce the risk of crackling by causing frames to be dropped more frequently."
-msgstr "Quando 'Salto fotogrammi' è impostato su 'Manuale', specifica la soglia di occupazione del buffer audio (percentuale) al di sotto della quale i fotogrammi verranno saltati. Valori più alti riducono il rischio di crepitii, ma causano un salto più frequente dei fotogrammi."
+msgstr "Quando 'Sakta fotogramma' è impostato a 'Manuale', specifica la soglia di occupazione del buffer audio (percentuale) al di sotto della quale i quadri verranno saltati. Valori più elevati riducono il rischio di rompere causando un calo più frequente dei fotogrammi."
 
 msgctxt "#30127"
 msgid "Audio"
@@ -543,7 +543,7 @@ msgstr "Abilita l'emulazione dell'unità sonora FM utilizzata da alcuni giochi S
 
 msgctxt "#30130"
 msgid "Select method used to emulate the FM Sound Unit of the Sega Mark III/Master System. 'MAME' option is fast, and runs full speed on most systems. 'Nuked' option is cycle accurate, very high quality, and has substantial CPU requirements."
-msgstr "Seleziona il metodo usato per emulare l'unità sonora FM del Sega Mark III/Master System. L'opzione 'MAME' è veloce e gira a piena velocità sulla maggior parte dei sistemi. L'opzione 'Nuked' è accurata al ciclo, di qualità molto alta e richiede molta CPU."
+msgstr "Selezionare il metodo utilizzato per emulare l'unità sonora FM del Sega Mark III/Master System. L'opzione 'MAME' è veloce e funziona a piena velocità sulla maggior parte dei sistemi. 'Nuked' opzione è ciclo accurato, qualità molto alta e ha requisiti di CPU sostanziali."
 
 msgctxt "#30131"
 msgid "MAME"
@@ -555,7 +555,7 @@ msgstr "Nuked"
 
 msgctxt "#30133"
 msgid "Select method used to emulate the FM synthesizer (main sound generator) of the Mega Drive/Genesis. 'MAME' options are fast, and run full speed on most systems. 'Nuked' options are cycle accurate, very high quality, and have substantial CPU requirements. The YM2612 chip is used by the original Model 1 Mega Drive/Genesis. The YM3438 is used in later Mega Drive/Genesis revisions."
-msgstr "Seleziona il metodo usato per emulare il sintetizzatore FM (generatore di suono principale) del Mega Drive/Genesis. Le opzioni 'MAME' sono veloci e girano a piena velocità sulla maggior parte dei sistemi. Le opzioni 'Nuked' sono accurate al ciclo, di qualità molto alta e richiedono molta CPU. Il chip YM2612 è usato dal Mega Drive/Genesis Model 1 originale. Lo YM3438 è usato nelle revisioni successive del Mega Drive/Genesis."
+msgstr "Selezionare il metodo utilizzato per emulare il sintetizzatore FM (generatore di suono principale) del Mega Drive/Genesis. Le opzioni 'MAME' sono veloci e funzionano a piena velocità sulla maggior parte dei sistemi. Le opzioni 'Nuked' sono ciclo accurato, qualità molto alta e hanno requisiti di CPU sostanziali. Il chip YM2612 viene utilizzato dal modello originale 1 Mega Drive/Genesis. Lo YM3438 viene utilizzato nelle successive revisioni di Mega Drive/Genesis."
 
 msgctxt "#30134"
 msgid "MAME (YM2612)"
@@ -591,31 +591,31 @@ msgstr "Mono"
 
 msgctxt "#30142"
 msgid "Enable a low pass audio filter to better simulate the characteristic sound of a Model 1 Mega Drive/Genesis."
-msgstr "Abilita un filtro audio passa-basso per simulare meglio il suono caratteristico di un Mega Drive/Genesis Model 1."
+msgstr "Abilita un filtro audio passa-basso per simulare meglio il suono caratteristico di un Megadrive/Genesis Modello 1."
 
 msgctxt "#30143"
 msgid "Low-Pass"
-msgstr "Passa-basso"
+msgstr "Passo-basso"
 
 msgctxt "#30144"
 msgid "Specify the cut-off frequency of the audio low pass filter. A higher value increases the perceived 'strength' of the filter, since a wider range of the high frequency spectrum is attenuated."
-msgstr "Specifica la frequenza di taglio del filtro audio passa-basso. Un valore più alto aumenta la 'forza' percepita del filtro, perché viene attenuata una gamma più ampia dello spettro delle alte frequenze."
+msgstr "Specificare la frequenza di cut-off del filtro passa-basso audio. Un valore più elevato aumenta la 'forza' percepita del filtro, poiché una gamma più ampia dello spettro ad alta frequenza è attenuata."
 
 msgctxt "#30145"
 msgid "Set the audio preamplifier level of the emulated SN76496 4-channel Programmable Sound Generator found in the SG-1000, Sega Mark III, Master System, Game Gear and Mega Drive/Genesis."
-msgstr "Imposta il livello del preamplificatore audio del generatore di suoni programmabile a 4 canali SN76496 emulato, presente in SG-1000, Sega Mark III, Master System, Game Gear e Mega Drive/Genesis."
+msgstr "Imposta il livello del preamplificatore audio del generatore audio programmabile a 4 canali SN76496 emulato trovato nello SG-1000, Sega Mark III, Master System, Game Gear e Mega Drive/Genesis."
 
 msgctxt "#30146"
 msgid "Set the audio preamplifier level of the emulated Mega Drive/Genesis FM sound synthesizer or Sega Mark III/Master System FM Sound Unit."
-msgstr "Imposta il livello del preamplificatore audio del sintetizzatore FM del Mega Drive/Genesis emulato o dell'unità sonora FM del Sega Mark III/Master System."
+msgstr "Imposta il livello del preamplificatore audio del sintetizzatore sonoro Mega Drive/Genesis FM emulato o dell'unità sonora Sega Mark III/Master System FM."
 
 msgctxt "#30147"
 msgid "Adjust the mixing volume of the emulated CD audio playback output."
-msgstr "Regola il volume di missaggio dell'uscita di riproduzione dell'audio CD emulato."
+msgstr "Regola il volume di miscelazione dell'uscita di riproduzione audio CD emulato."
 
 msgctxt "#30148"
 msgid "Adjust the mixing volume of the emulated Sega CD/Mega-CD RF5C164 PCM sound generator output."
-msgstr "Regola il volume di missaggio dell'uscita del generatore sonoro PCM RF5C164 del Sega CD/Mega-CD emulato."
+msgstr "Regolare il volume di miscelazione dell'emulata uscita del generatore di suono Sega CD/Mega-CD RF5C164 PCM."
 
 msgctxt "#30149"
 msgid "Adjust the low range band of the internal audio equalizer."
@@ -635,23 +635,23 @@ msgstr "Input"
 
 msgctxt "#30153"
 msgid "Change light gun and/or mouse input settings."
-msgstr "Cambia le impostazioni di input della pistola ottica e/o del mouse."
+msgstr "Cambia le impostazioni di input della pistola leggera e/o del mouse."
 
 msgctxt "#30154"
 msgid "Use a mouse-controlled 'Light Gun' or 'Touchscreen' input."
-msgstr "Usa un ingresso 'Pistola ottica' o 'Touchscreen' controllato dal mouse."
+msgstr "Usa un ingresso 'Pistola Ottica' o 'Schermo tattile\" controllato dal mouse."
 
 msgctxt "#30155"
 msgid "Light Gun"
-msgstr "Pistola ottica"
+msgstr "Pistola Ottica"
 
 msgctxt "#30156"
 msgid "Touchscreen"
-msgstr "Touchscreen"
+msgstr "Schermo tattile"
 
 msgctxt "#30157"
 msgid "Display light gun crosshairs when using the MD Menacer, MD Justifiers and MS Light Phaser input device types."
-msgstr "Mostra i mirini della pistola ottica quando si usano i tipi di dispositivo di input MD Menacer, MD Justifiers e MS Light Phaser."
+msgstr "Mostra i mirini della pistola leggera quando si utilizzano i tipi di dispositivo di ingresso MD Menacer, MD Justifiers e MS Light Phaser."
 
 msgctxt "#30158"
 msgid "Inverts the Y-axis of the MD Mouse input device type."
@@ -659,7 +659,7 @@ msgstr "Inverte l'asse Y del tipo di dispositivo di ingresso MD Mouse."
 
 msgctxt "#30159"
 msgid "Emulation Hacks"
-msgstr "Hack di emulazione"
+msgstr "Hack di Emulazione"
 
 msgctxt "#30160"
 msgid "Change processor overclocking and emulation accuracy settings that affect low-level performance and compatibility."
@@ -667,15 +667,15 @@ msgstr "Cambia le impostazioni di overclocking e di accuratezza dell'emulazione 
 
 msgctxt "#30161"
 msgid "Removes the original sprite-per-scanline hardware limit. This reduces flickering but can cause visual glitches, as some games exploit the hardware limit to generate special effects."
-msgstr "Rimuove il limite hardware originale di sprite per scanline. Questo riduce lo sfarfallio ma può causare problemi visivi, poiché alcuni giochi sfruttano il limite hardware per generare effetti speciali."
+msgstr "Rimuove il limite hardware originale sprite-per-scanline. Questo riduce lo sfarfallio ma può causare problemi visivi, poiché alcuni giochi sfruttano il limite hardware per generare effetti speciali."
 
 msgctxt "#30162"
 msgid "Allows each individual cell to be scrolled vertically, instead of 16px 2-cell, by averaging out with the vscroll value of the neighbouring cell. This hack only applies to few games that use 2-cell vertical scroll mode."
-msgstr "Consente a ogni singola cella di scorrere verticalmente, invece che a blocchi di 16px (2 celle), calcolando la media con il valore vscroll della cella vicina. Questo hack si applica solo a pochi giochi che usano la modalità di scorrimento verticale a 2 celle."
+msgstr "Consente ad ogni singola cella di scorrere verticalmente, invece di 16px 2-cell, calcolando la media con il valore vscroll della cella vicina. Questo hack si applica solo a pochi giochi che utilizzano la modalità di scorrimento verticale a 2 celle."
 
 msgctxt "#30163"
 msgid "Only when Enhanced per-tile vertical scroll is enabled. Adjusts the limit of the vertical scroll enhancement. When the vscroll difference between neighbouring tiles is bigger than this limit, the enhancement is disabled."
-msgstr "Solo quando 'Scorrimento verticale per tile migliorato' è abilitato. Regola il limite del miglioramento dello scorrimento verticale. Quando la differenza di vscroll tra tile vicini supera questo limite, il miglioramento viene disabilitato."
+msgstr "Solo quando è abilitato lo scorrimento verticale per tile migliorato. Regola il limite dell'aumento dello scorrimento verticale. Quando la differenza di vscroll tra le tessere vicine è più grande di questo limite, il miglioramento è disabilitato."
 
 msgctxt "#30164"
 msgid "Overclock the emulated CPU. Can reduce slowdown, but may cause glitches."
@@ -751,23 +751,23 @@ msgstr "500%"
 
 msgctxt "#30182"
 msgid "Emulate system lock-ups that occur on real hardware when performing illegal address access. This should only be disabled when playing certain demos and homebrew that rely on illegal behavior for correct operation."
-msgstr "Emula i blocchi di sistema che si verificano sull'hardware reale in caso di accesso illegale agli indirizzi. Disabilitalo solo con alcune demo e homebrew che dipendono da comportamenti illegali per funzionare correttamente."
+msgstr "Emulare i blocchi di sistema che si verificano sull'hardware reale quando si esegue l'accesso illegale agli indirizzi. Questo dovrebbe essere disabilitato solo durante la riproduzione di alcune demo e homebrew che si basano su comportamenti illegali per il corretto funzionamento."
 
 msgctxt "#30183"
 msgid "The Mega Drive/Genesis main CPU (Motorola 68000) generates an Address Error exception (crash) when attempting to perform unaligned memory access. Enabling this will simulate this behavior. It should only be disabled when playing ROM hacks, since these are typically developed using less accurate emulators and may rely on invalid RAM access for correct operation."
-msgstr "La CPU principale del Mega Drive/Genesis (Motorola 68000) genera un'eccezione di errore di indirizzo (crash) quando tenta un accesso non allineato alla memoria. Abilitandolo si simula questo comportamento. Va disabilitato solo con gli hack di ROM, perché in genere sono sviluppati con emulatori meno accurati e possono dipendere da accessi RAM non validi per funzionare correttamente."
+msgstr "La CPU principale Mega Drive/Genesis (Motorola 68000) genera un'eccezione di errore di indirizzo (crash) quando si tenta di eseguire l'accesso alla memoria non allineato. Abilitando questo si simulerà questo comportamento. Dovrebbe essere disabilitato solo durante la riproduzione di hack ROM, dal momento che questi sono in genere sviluppati utilizzando emulatori meno accurati e possono fare affidamento su un accesso RAM non valido per il corretto funzionamento."
 
 msgctxt "#30184"
 msgid "Simulate original CD hardware latency when initiating a read or seeking to a specific location on loaded disc. This is required by a few CD games that crash if CD data is available too soon and also fixes CD audio desync issues in some games. Disabling this can be useful with MSU-MD games as it makes CD audio tracks loops more seamless."
-msgstr "Simula la latenza originale dell'hardware del CD quando si avvia una lettura o si cerca una posizione specifica sul disco caricato. È richiesto da alcuni giochi CD che si bloccano se i dati del CD sono disponibili troppo presto e risolve anche problemi di desincronizzazione dell'audio CD in alcuni giochi. Disabilitarlo può essere utile con i giochi MSU-MD, perché rende più continui i loop delle tracce audio CD."
+msgstr "Simula la latenza originale dell'hardware del CD quando si avvia una lettura o si cerca di trovare una posizione specifica sul disco caricato. Questo è richiesto da alcuni giochi CD che si bloccano se i dati CD sono disponibili troppo presto e risolve anche problemi di desincronizzazione audio CD in alcuni giochi. Disabilitare questo può essere utile con i giochi MSU-MD in quanto rende le tracce audio CD cicli più senza soluzione di continuità."
 
 msgctxt "#30185"
 msgid "Load CD image to memory on startup. CHD supported only. Restart Required."
-msgstr "Carica l'immagine CD in memoria all'avvio. Solo CHD. Riavvio richiesto."
+msgstr "Carica l'immagine CD sulla memoria all'avvio. Solo CHD. Riavvia richiesto."
 
 msgctxt "#30186"
 msgid "Advanced Channel Volume Settings"
-msgstr "Impostazioni avanzate del volume dei canali"
+msgstr "Impostazioni Avanzate Del Volume Dei Canali"
 
 msgctxt "#30187"
 msgid "Change the volume of individual hardware audio channels."
@@ -779,7 +779,7 @@ msgstr "Mostra le impostazioni avanzate del volume audio (riapri il menu)"
 
 msgctxt "#30189"
 msgid "Enable configuration of low-level audio channel parameters. NOTE: Quick Menu must be toggled for this setting to take effect."
-msgstr "Abilita la configurazione dei parametri di basso livello dei canali audio. NOTA: per rendere effettiva questa impostazione bisogna aprire e richiudere il menu rapido."
+msgstr "Abilita la configurazione dei parametri del canale audio a basso livello. NOTA: il menu rapido deve essere attivato perché questa impostazione abbia effetto."
 
 msgctxt "#30190"
 msgid "Reduce the volume of the PSG Tone Channel 0."
@@ -795,67 +795,67 @@ msgstr "Riduce il volume del tono PSG del canale 2."
 
 msgctxt "#30193"
 msgid "Reduce the volume of the PSG Noise Channel 3."
-msgstr "Riduce il volume del rumore PSG del canale 3."
+msgstr "Riduce il volume del tono PSG del canale 3."
 
 msgctxt "#30194"
 msgid "Reduce the volume of the Mega Drive/Genesis FM Channel 0. Only works with MAME FM emulators."
-msgstr "Riduce il volume del canale FM 0 del Mega Drive/Genesis. Funziona solo con gli emulatori FM MAME."
+msgstr "Riduce il volume del Mega Drive/Genesis FM Canale 0. Funziona solo con gli emulatori MAME FM."
 
 msgctxt "#30195"
 msgid "Reduce the volume of the Mega Drive/Genesis FM Channel 1. Only works with MAME FM emulators."
-msgstr "Riduce il volume del canale FM 1 del Mega Drive/Genesis. Funziona solo con gli emulatori FM MAME."
+msgstr "Riduce il volume del Mega Drive/Genesis FM Canale 1. Funziona solo con gli emulatori MAME FM."
 
 msgctxt "#30196"
 msgid "Reduce the volume of the Mega Drive/Genesis FM Channel 2. Only works with MAME FM emulators."
-msgstr "Riduce il volume del canale FM 2 del Mega Drive/Genesis. Funziona solo con gli emulatori FM MAME."
+msgstr "Riduce il volume del Mega Drive/Genesis FM Canale 2. Funziona solo con gli emulatori MAME FM."
 
 msgctxt "#30197"
 msgid "Reduce the volume of the Mega Drive/Genesis FM Channel 3. Only works with MAME FM emulators."
-msgstr "Riduce il volume del canale FM 3 del Mega Drive/Genesis. Funziona solo con gli emulatori FM MAME."
+msgstr "Riduce il volume del Mega Drive/Genesis FM Canale 3. Funziona solo con gli emulatori MAME FM."
 
 msgctxt "#30198"
 msgid "Reduce the volume of the Mega Drive/Genesis FM Channel 4. Only works with MAME FM emulators."
-msgstr "Riduce il volume del canale FM 4 del Mega Drive/Genesis. Funziona solo con gli emulatori FM MAME."
+msgstr "Riduce il volume del Mega Drive/Genesis FM Canale 4. Funziona solo con gli emulatori MAME FM."
 
 msgctxt "#30199"
 msgid "Reduce the volume of the Mega Drive/Genesis FM Channel 5. Only works with MAME FM emulators."
-msgstr "Riduce il volume del canale FM 5 del Mega Drive/Genesis. Funziona solo con gli emulatori FM MAME."
+msgstr "Riduce il volume del Mega Drive/Genesis FM Canale 5. Funziona solo con gli emulatori MAME FM."
 
 msgctxt "#30200"
 msgid "Reduce the volume of the Master System FM Channel 0."
-msgstr "Riduce il volume del canale FM 0 del Master System."
+msgstr "Riduce il Volume del Master System FM del Canale 0."
 
 msgctxt "#30201"
 msgid "Reduce the volume of the Master System FM Channel 1."
-msgstr "Riduce il volume del canale FM 1 del Master System."
+msgstr "Riduci il volume del Master System FM Canale 1."
 
 msgctxt "#30202"
 msgid "Reduce the volume of the Master System FM Channel 2."
-msgstr "Riduce il volume del canale FM 2 del Master System."
+msgstr "Riduci il volume del Master System FM Canale 2."
 
 msgctxt "#30203"
 msgid "Reduce the volume of the Master System FM Channel 3."
-msgstr "Riduce il volume del canale FM 3 del Master System."
+msgstr "Riduci il volume del Master System FM Canale 3."
 
 msgctxt "#30204"
 msgid "Reduce the volume of the Master System FM Channel 4."
-msgstr "Riduce il volume del canale FM 4 del Master System."
+msgstr "Riduci il volume del Master System FM Canale 4."
 
 msgctxt "#30205"
 msgid "Reduce the volume of the Master System FM Channel 5."
-msgstr "Riduce il volume del canale FM 5 del Master System."
+msgstr "Riduci il volume del Master System FM Canale 5."
 
 msgctxt "#30206"
 msgid "Reduce the volume of the Master System FM Channel 6."
-msgstr "Riduce il volume del canale FM 6 del Master System."
+msgstr "Riduci il volume del Master System FM Canale 6."
 
 msgctxt "#30207"
 msgid "Reduce the volume of the Master System FM Channel 7."
-msgstr "Riduce il volume del canale FM 7 del Master System."
+msgstr "Riduci il volume del Master System FM Canale 7."
 
 msgctxt "#30208"
 msgid "Reduce the volume of the Master System FM Channel 8."
-msgstr "Riduce il volume del canale FM 8 del Master System."
+msgstr "Riduci il volume del Master System FM Canale 8."
 
 msgctxt "#30209"
 msgid "NTSC PAR"

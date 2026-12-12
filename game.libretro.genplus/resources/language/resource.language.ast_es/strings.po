@@ -111,7 +111,7 @@ msgstr "FM de Mega Drive/Genesis"
 
 msgctxt "#30021"
 msgid "Sound Output"
-msgstr "Salida del soníu"
+msgstr "Salida del son"
 
 msgctxt "#30022"
 msgid "Audio Filter"
