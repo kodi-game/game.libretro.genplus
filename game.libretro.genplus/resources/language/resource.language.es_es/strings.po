@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: game.libretro.genplus\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: 2017-02-04 09:56i\n"
-"PO-Revision-Date: 2026-12-15 11:52+0000\n"
+"PO-Revision-Date: 2026-12-18 11:26+0000\n"
 "Last-Translator: Alfonso Cachero <alfonso.cachero@gmail.com>\n"
 "Language-Team: Spanish (Spain) <https://kodi.weblate.cloud/projects/kodi-add-ons-game/game-libretro-genplus/es_es/>\n"
 "Language: es_es\n"
@@ -31,35 +31,35 @@ msgstr "Un agradecimiento especial a twinaphex por readaptar las mejoras de la v
 
 msgctxt "#30001"
 msgid "System Hardware"
-msgstr "Hardware del sistema"
+msgstr "Hardware del Sistema"
 
 msgctxt "#30002"
 msgid "System Region"
-msgstr "Región del sistema"
+msgstr "Región del Sistema"
 
 msgctxt "#30003"
 msgid "System Boot ROM"
-msgstr "ROM de arranque del sistema"
+msgstr "ROM de Arranque del Sistema"
 
 msgctxt "#30004"
 msgid "CD System BRAM (Requires Restart)"
-msgstr "BRAM Sistema CD (Requiere Reinicio)"
+msgstr "BRAM del Sistema CD (Requiere Reinicio)"
 
 msgctxt "#30005"
 msgid "CD Backup Cart BRAM (Requires Restart)"
-msgstr "BRAM Cartucho de Respaldo CD (Requiere Reinicio)"
+msgstr "BRAM del Cartucho de Respaldo CD (Requiere Reinicio)"
 
 msgctxt "#30006"
 msgid "CD Backup Cart BRAM Size (Requires Restart)"
-msgstr "Tamaño de Cartucho BRAM de Respaldo de CD (Requiere Reinicio)"
+msgstr "Tamaño de la BRAM del Cartucho de Respaldo CD (Requiere Reinicio)"
 
 msgctxt "#30007"
 msgid "CD add-on (MD mode) (Requires Restart)"
-msgstr "Add-on CD (Modo MD) (Requiere Reinicio)"
+msgstr "Módulo de CD (modo MD) (Requiere Reinicio)"
 
 msgctxt "#30008"
 msgid "Cartridge Lock-On"
-msgstr "Bloqueo de Cartucho"
+msgstr "Lock-On de Cartucho"
 
 msgctxt "#30009"
 msgid "Core-Provided Aspect Ratio"
