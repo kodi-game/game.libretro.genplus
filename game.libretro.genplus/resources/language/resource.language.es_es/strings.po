@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: game.libretro.genplus\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: 2017-02-04 09:56i\n"
-"PO-Revision-Date: 2026-12-18 18:02+0000\n"
+"PO-Revision-Date: 2026-12-19 09:59+0000\n"
 "Last-Translator: Alfonso Cachero <alfonso.cachero@gmail.com>\n"
 "Language-Team: Spanish (Spain) <https://kodi.weblate.cloud/projects/kodi-add-ons-game/game-libretro-genplus/es_es/>\n"
 "Language: es_es\n"
@@ -43,19 +43,19 @@ msgstr "ROM de Arranque del Sistema"
 
 msgctxt "#30004"
 msgid "CD System BRAM (Requires Restart)"
-msgstr "BRAM del Sistema CD (Requiere Reinicio)"
+msgstr "BRAM del Sistema CD (Requiere Reiniciar)"
 
 msgctxt "#30005"
 msgid "CD Backup Cart BRAM (Requires Restart)"
-msgstr "BRAM del Cartucho de Respaldo CD (Requiere Reinicio)"
+msgstr "BRAM del Cartucho de Respaldo CD (Requiere Reiniciar)"
 
 msgctxt "#30006"
 msgid "CD Backup Cart BRAM Size (Requires Restart)"
-msgstr "Tamaño de la BRAM del Cartucho de Respaldo CD (Requiere Reinicio)"
+msgstr "Tamaño de la BRAM del Cartucho de Respaldo CD (Requiere Reiniciar)"
 
 msgctxt "#30007"
 msgid "CD add-on (MD mode) (Requires Restart)"
-msgstr "Módulo de CD (modo MD) (Requiere Reinicio)"
+msgstr "Módulo de CD (modo MD) (Requiere Reiniciar)"
 
 msgctxt "#30008"
 msgid "Cartridge Lock-On"
@@ -447,7 +447,7 @@ msgstr "Cambia las opciones de relación de aspecto, recorte de imagen, filtros 
 
 msgctxt "#30106"
 msgid "Choose the preferred content aspect ratio. This will only apply when RetroArch's aspect ratio is set to 'Core provided' in the Video settings."
-msgstr "Elige la relación de aspecto preferida del contenido. Solo se aplica cuando la relación de aspecto de RetroArch está configurada como 'Proporcionada por el Núcleo' en los ajustes de Vídeo."
+msgstr "Permite elegir la relación de aspecto preferida del contenido. Solo se aplica cuando la relación de aspecto de RetroArch está configurada como 'Proporcionada por el núcleo' en los ajustes de Vídeo."
 
 msgctxt "#30107"
 msgid "Enable this to display the overscan regions at the top/bottom and/or left/right of the screen. These would normally be hidden by the bezel around the edge of a standard-definition television."
