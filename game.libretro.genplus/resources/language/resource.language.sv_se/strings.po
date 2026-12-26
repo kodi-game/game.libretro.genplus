@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: game.libretro.genplus\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: 2017-02-04 09:56i\n"
-"PO-Revision-Date: 2026-11-02 20:50+0000\n"
+"PO-Revision-Date: 2026-12-26 12:02+0000\n"
 "Last-Translator: Daniel Nylander <daniel@danielnylander.se>\n"
 "Language-Team: Swedish <https://kodi.weblate.cloud/projects/kodi-add-ons-game/game-libretro-genplus/sv_se/>\n"
 "Language: sv_se\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.10.1\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 msgctxt "Addon Summary"
 msgid "Sega - MS/GG/MD/CD (Genesis Plus GX)"
@@ -47,11 +47,11 @@ msgstr "CD-System BRAM (Kräver omstart)"
 
 msgctxt "#30005"
 msgid "CD Backup Cart BRAM (Requires Restart)"
-msgstr "CD Backup Cart BRAM (kräver omstart)"
+msgstr "BRAM för CD-säkerhetskassett (kräver omstart)"
 
 msgctxt "#30006"
 msgid "CD Backup Cart BRAM Size (Requires Restart)"
-msgstr "CD Backup Cart BRAM-storlek (kräver omstart)"
+msgstr "BRAM-storlek för CD-säkerhetskassett (kräver omstart)"
 
 msgctxt "#30007"
 msgid "CD add-on (MD mode) (Requires Restart)"
@@ -379,7 +379,7 @@ msgstr "Per-kassett"
 
 msgctxt "#30089"
 msgid "Sets the backup ram cart size when running Sega CD/Mega-CD content. Useful when setting the backup ram cart to Per-Game to avoid multiple larger cart sizes."
-msgstr "Ställer in storleken på backup-ramkortet när du kör Sega CD/Mega-CD-innehåll. Användbart när du ställer in backup-ramkortet på Per spel för att undvika flera större kortstorlekar."
+msgstr "Ställer in storleken på reservminneskassettet när du kör Sega CD/Mega-CD-innehåll. Användbart när du ställer in reservminneskassettet på Per spel för att undvika flera större kortstorlekar."
 
 msgctxt "#30090"
 msgid "128Kbit"
@@ -507,7 +507,7 @@ msgstr "Använd ett ”efterbilds”-filter för att efterlikna LCD-skärmarna p
 
 msgctxt "#30121"
 msgid "Interlaced Mode 2 allows the Mega Drive/Genesis to output a double height (high resolution) 320x448 image by drawing alternate scan lines each frame (this is used by Sonic the Hedgehog 2 and Combat Cars multiplayer modes). 'Double Field' mimics original hardware, producing a sharp image with flickering/interlacing artifacts. 'Single Field' applies a deinterlacing filter, which stabilizes the image but causes mild blurring."
-msgstr "Interlaced Mode 2 gör att Mega Drive/Genesis kan ge en bild med 320x448 punkter och dubbel höjd genom att rita varannan bildrad i varje bildruta. Det används i flerspelarlägena i Sonic the Hedgehog 2 och Combat Cars. ”Double Field” efterliknar originalhårdvaran och ger en skarp bild med flimmer och sammanflätningsartefakter. ”Single Field” använder ett avsammanflätningsfilter som stabiliserar bilden men orsakar lätt oskärpa."
+msgstr "Interlaced Mode 2 gör att Mega Drive/Genesis kan ge en bild med 320x448 punkter och dubbel höjd genom att rita varannan bildrad i varje bildruta. Det används i flerspelarlägena i Sonic the Hedgehog 2 och Combat Cars. ”Double Field” efterliknar originalmaskinvaran och ger en skarp bild med flimmer och sammanflätningsartefakter. ”Single Field” använder ett avsammanflätningsfilter som stabiliserar bilden men orsakar lätt oskärpa."
 
 msgctxt "#30122"
 msgid "Single Field"
@@ -519,7 +519,7 @@ msgstr "Dubbelt fält"
 
 msgctxt "#30124"
 msgid "Skip frames to avoid audio buffer under-run (crackling). Improves performance at the expense of visual smoothness. 'Auto' skips frames when advised by the frontend. 'Manual' utilizes the 'Frameskip Threshold (%)' setting."
-msgstr "Hoppa över bildrutor för att undvika ljudbuffert-underkörning (sprakande). Förbättrar prestanda på bekostnad av visuell jämnhet. \"Automatiskt\" hoppar över bildrutor när det rekommenderas av gränssnittet. \"Manuell\" använder inställningen \"Tröskelvärde för bildrutsöverhoppning (%)\" för att hoppa över bildrutor."
+msgstr "Hoppa över bildrutor för att undvika tom ljudbuffert (sprakande). Förbättrar prestanda på bekostnad av visuell jämnhet. \"Automatiskt\" hoppar över bildrutor när det rekommenderas av gränssnittet. \"Manuell\" använder inställningen \"Tröskelvärde för bildrutsöverhoppning (%)\" för att hoppa över bildrutor."
 
 msgctxt "#30125"
 msgid "Manual"
@@ -671,7 +671,7 @@ msgstr "Tar bort den ursprungliga hårdvarubegränsningen för sprite per skanni
 
 msgctxt "#30162"
 msgid "Allows each individual cell to be scrolled vertically, instead of 16px 2-cell, by averaging out with the vscroll value of the neighbouring cell. This hack only applies to few games that use 2-cell vertical scroll mode."
-msgstr "Gör det möjligt att bläddra vertikalt i varje enskild cell, istället för 16px 2-cell, genom att beräkna genomsnittet med vscroll-värdet för den angränsande cellen. Detta hack gäller endast för ett fåtal spel som använder 2-cell vertikalt bläddringsläge."
+msgstr "Gör det möjligt att rulla vertikalt i varje enskild cell, istället för 16px 2-cell, genom att beräkna genomsnittet med vscroll-värdet för den angränsande cellen. Detta hack gäller endast för ett fåtal spel som använder 2-cell vertikalt bläddringsläge."
 
 msgctxt "#30163"
 msgid "Only when Enhanced per-tile vertical scroll is enabled. Adjusts the limit of the vertical scroll enhancement. When the vscroll difference between neighbouring tiles is bigger than this limit, the enhancement is disabled."
